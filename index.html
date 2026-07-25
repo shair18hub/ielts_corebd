@@ -1,0 +1,3180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Core - Premium IELTS Preparation Platform</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Custom Styles for Premium Look */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            background-attachment: fixed;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        /* Glassmorphism Effect */
+        .glass {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+        
+        .glass-dark {
+            background: rgba(0, 0, 0, 0.2);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+        }
+        
+        /* Smooth Animations */
+        .fade-in {
+            animation: fadeIn 0.6s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .slide-in {
+            animation: slideIn 0.5s ease-out;
+        }
+        
+        @keyframes slideIn {
+            from {
+                transform: translateX(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+        
+        /* Premium Gradient Buttons */
+        .btn-premium {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+            padding: 14px 32px;
+            border-radius: 50px;
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px 0 rgba(102, 126, 234, 0.4);
+        }
+        
+        .btn-premium:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px 0 rgba(102, 126, 234, 0.6);
+        }
+        
+        .btn-secondary {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            border: none;
+            padding: 14px 32px;
+            border-radius: 50px;
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px 0 rgba(245, 87, 108, 0.4);
+        }
+        
+        .btn-secondary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px 0 rgba(245, 87, 108, 0.6);
+        }
+        
+        /* Skill Cards Hover Effect */
+        .skill-card {
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+            cursor: pointer;
+        }
+        
+        .skill-card:hover {
+            transform: scale(1.05) translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+        }
+        
+        /* Navigation Styles */
+        .nav-link {
+            position: relative;
+            transition: all 0.3s ease;
+            padding: 8px 16px;
+            border-radius: 10px;
+        }
+        
+        .nav-link:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .nav-link.active {
+            background: rgba(102, 126, 234, 0.3);
+        }
+        
+        /* Hide all pages by default */
+        .page-section {
+            display: none;
+        }
+        
+        .page-section.active {
+            display: block;
+        }
+        
+        /* Hero Section */
+        .hero-title {
+            font-size: 4rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        /* Progress Bar */
+        .progress-bar {
+            height: 10px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            border-radius: 10px;
+            transition: width 0.5s ease;
+        }
+        
+        /* Audio Player Custom Styles */
+        audio {
+            width: 100%;
+            border-radius: 10px;
+        }
+        
+        /* Textarea Styles */
+        textarea {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: white;
+            border-radius: 10px;
+            padding: 16px;
+            width: 100%;
+            resize: vertical;
+        }
+        
+        textarea::placeholder {
+            color: rgba(255, 255, 255, 0.5);
+        }
+        
+        /* Input Styles */
+        input[type="text"], input[type="file"], input[type="url"] {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: white;
+            border-radius: 10px;
+            padding: 12px 16px;
+            width: 100%;
+        }
+        
+        input::placeholder {
+            color: rgba(255, 255, 255, 0.5);
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            
+            .skill-card {
+                margin-bottom: 20px;
+            }
+        }
+        
+        /* Scrollbar Styles */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 10px;
+        }
+        
+        /* Footer */
+        footer {
+            background: rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(10px);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        /* Login Modal Styles */
+        .login-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(10px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+        }
+        
+        .login-box {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            padding: 40px;
+            max-width: 400px;
+            width: 90%;
+        }
+
+        .confirm-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.75);
+            backdrop-filter: blur(8px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10000;
+        }
+
+        .confirm-box {
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(20px);
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+            padding: 28px;
+            max-width: 420px;
+            width: 92%;
+        }
+
+        .btn-compact {
+            padding: 8px 14px;
+            border-radius: 10px;
+            font-size: 0.875rem;
+        }
+        
+        input[type="password"] {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: white;
+            border-radius: 10px;
+            padding: 12px 16px;
+            width: 100%;
+        }
+        
+        .hidden {
+            display: none !important;
+        }
+        
+        /* Search Bar Styles */
+        .search-container {
+            position: relative;
+            width: 100%;
+            max-width: 500px;
+        }
+        
+        .search-results {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.95);
+            backdrop-filter: blur(20px);
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            max-height: 400px;
+            overflow-y: auto;
+            z-index: 1000;
+            margin-top: 8px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+        }
+        
+        .search-result-item {
+            padding: 12px 16px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .search-result-item:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+        
+        .search-result-item:last-child {
+            border-bottom: none;
+        }
+        
+        /* Admin Tab Navigation */
+        .admin-tabs {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+        
+        .admin-tab {
+            padding: 10px 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .admin-tab:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+        
+        .admin-tab.active {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-color: transparent;
+        }
+        
+        .admin-content-section {
+            display: none;
+        }
+        
+        .admin-content-section.active {
+            display: block;
+        }
+        
+        /* Material List Items */
+        .material-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 16px;
+            border-radius: 10px;
+            margin-bottom: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .material-item:hover {
+            background: rgba(255, 255, 255, 0.08);
+        }
+        
+        /* Upload Progress */
+        .upload-progress {
+            height: 4px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 4px;
+            overflow: hidden;
+            margin-top: 8px;
+        }
+        
+        .upload-progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            transition: width 0.3s ease;
+        }
+        
+        /* Search Highlight Animation */
+        @keyframes highlightFlash {
+            0%, 100% { background-color: transparent; }
+            50% { background-color: rgba(102, 126, 234, 0.3); }
+        }
+        
+        .highlight-flash {
+            animation: highlightFlash 1s ease-in-out 2;
+            border-radius: 10px;
+        }
+        
+        /* Search Result Highlight */
+        mark {
+            background-color: rgba(250, 204, 21, 0.3);
+            color: #fef08a;
+            padding: 2px 4px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- Navigation Bar -->
+    <nav class="glass-dark sticky top-0 z-50 mb-8">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex flex-wrap items-center justify-between gap-4">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <i class="fas fa-graduation-cap text-3xl text-purple-400"></i>
+                    <h1 class="text-2xl font-bold">IELTS Core</h1>
+                </div>
+                
+                <!-- Global Search Bar -->
+                <div class="search-container hidden md:block flex-1 max-w-md mx-4">
+                    <div class="relative">
+                        <input 
+                            type="text" 
+                            id="global-search" 
+                            placeholder="Search materials, topics, tests..." 
+                            class="w-full pl-12 pr-4 py-3 bg-white/10 border border-white/20 text-white rounded-lg focus:outline-none focus:border-purple-400"
+                            onkeyup="performGlobalSearch(this.value)"
+                        >
+                        <i class="fas fa-search absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400"></i>
+                    </div>
+                    <div id="search-results" class="search-results hidden"></div>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+                
+                <!-- Navigation Links -->
+                <div id="nav-menu" class="hidden md:flex flex-col md:flex-row md:space-x-6 w-full md:w-auto mt-4 md:mt-0">
+                    <a href="#" class="nav-link active" onclick="showPage('home')">
+                        <i class="fas fa-home mr-2"></i>Home
+                    </a>
+                    <a href="#" class="nav-link" onclick="showPage('dashboard')">
+                        <i class="fas fa-tachometer-alt mr-2"></i>Dashboard
+                    </a>
+                    <a href="#" class="nav-link" onclick="showPage('reading')">
+                        <i class="fas fa-book mr-2"></i>Reading
+                    </a>
+                    <a href="#" class="nav-link" onclick="showPage('listening')">
+                        <i class="fas fa-headphones mr-2"></i>Listening
+                    </a>
+                    <a href="#" class="nav-link" onclick="showPage('writing')">
+                        <i class="fas fa-pen mr-2"></i>Writing
+                    </a>
+                    <a href="#" class="nav-link" onclick="showPage('speaking')">
+                        <i class="fas fa-microphone mr-2"></i>Speaking
+                    </a>
+                    <!-- Admin icon - always visible, triggers login if not authenticated -->
+                    <a href="#" class="nav-link" onclick="showPage('admin')">
+                        <i class="fas fa-user-shield mr-2"></i>Admin
+                    </a>
+                    <!-- Logout button - only visible when logged in -->
+                    <a href="#" id="logout-btn" class="nav-link hidden" onclick="logout()">
+                        <i class="fas fa-sign-out-alt mr-2"></i>Logout
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Login Modal -->
+    <div id="login-modal" class="login-modal hidden">
+        <div class="login-box">
+            <div class="text-center mb-6">
+                <i class="fas fa-lock text-5xl text-purple-400 mb-4"></i>
+                <h2 class="text-3xl font-bold mb-2">Admin Login</h2>
+                <p class="text-gray-300">Enter your credentials to access the Admin Panel</p>
+            </div>
+            
+            <div id="login-error" class="hidden bg-red-500/20 border border-red-500 text-red-200 px-4 py-3 rounded-lg mb-4">
+                <i class="fas fa-exclamation-circle mr-2"></i>
+                <span id="login-error-message">Invalid credentials</span>
+            </div>
+            
+            <div class="space-y-4">
+                <div>
+                    <label class="block mb-2 font-semibold">Username</label>
+                    <input type="text" id="admin-username" placeholder="Enter username" class="w-full" autocomplete="username">
+                </div>
+                
+                <div>
+                    <label class="block mb-2 font-semibold">Password</label>
+                    <input type="password" id="admin-password" placeholder="Enter password" class="w-full" autocomplete="current-password">
+                </div>
+                
+                <button class="btn-premium w-full" onclick="attemptLogin()">
+                    <i class="fas fa-sign-in-alt mr-2"></i>Login
+                </button>
+                
+                <button class="btn-secondary w-full" onclick="closeLoginModal()">
+                    <i class="fas fa-times mr-2"></i>Cancel
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Delete Confirmation Modal -->
+    <div id="delete-confirm-modal" class="confirm-modal hidden">
+        <div class="confirm-box">
+            <div class="flex items-center mb-4">
+                <i class="fas fa-exclamation-triangle text-2xl text-yellow-400 mr-3"></i>
+                <h3 class="text-2xl font-bold">Confirm Delete</h3>
+            </div>
+            <p class="text-gray-200 mb-6" id="delete-confirm-message">Are you sure you want to delete this item?</p>
+            <div class="flex justify-end gap-3">
+                <button class="btn-premium btn-compact" onclick="closeDeleteConfirmModal()">Cancel</button>
+                <button class="btn-secondary btn-compact" onclick="confirmDeleteAction()">Delete</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- HOME PAGE -->
+    <section id="home-page" class="page-section active">
+        <div class="container mx-auto px-6">
+            
+            <!-- Hero Section -->
+            <div class="text-center mb-20 fade-in">
+                <h1 class="hero-title mb-6">Master Your IELTS Journey</h1>
+                <p class="text-xl text-gray-300 mb-8 max-w-3xl mx-auto">
+                    Welcome to IELTS Core - Your premium platform for comprehensive IELTS preparation. 
+                    Access world-class materials, practice tests, and expert guidance to achieve your dream score.
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <button class="btn-premium" onclick="showPage('dashboard')">
+                        Get Started <i class="fas fa-arrow-right ml-2"></i>
+                    </button>
+                    <button class="btn-secondary" onclick="showPage('reading')">
+                        Start Practicing <i class="fas fa-play ml-2"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Four Skills Cards -->
+            <div class="mb-20">
+                <h2 class="text-4xl font-bold text-center mb-12">Master All Four Skills</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    
+                    <!-- Listening Card -->
+                    <div class="glass skill-card p-8 text-center" onclick="showPage('listening')">
+                        <div class="text-6xl mb-4">
+                            <i class="fas fa-headphones text-blue-400"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Listening</h3>
+                        <p class="text-gray-300 mb-4">
+                            Practice with authentic audio materials and improve your listening comprehension
+                        </p>
+                        <button class="btn-premium w-full">Start Listening</button>
+                    </div>
+                    
+                    <!-- Reading Card -->
+                    <div class="glass skill-card p-8 text-center" onclick="showPage('reading')">
+                        <div class="text-6xl mb-4">
+                            <i class="fas fa-book-open text-green-400"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Reading</h3>
+                        <p class="text-gray-300 mb-4">
+                            Access extensive reading passages and develop your comprehension skills
+                        </p>
+                        <button class="btn-premium w-full">Start Reading</button>
+                    </div>
+                    
+                    <!-- Writing Card -->
+                    <div class="glass skill-card p-8 text-center" onclick="showPage('writing')">
+                        <div class="text-6xl mb-4">
+                            <i class="fas fa-pen-fancy text-purple-400"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Writing</h3>
+                        <p class="text-gray-300 mb-4">
+                            Practice Task 1 and Task 2 with sample questions and improve your writing
+                        </p>
+                        <button class="btn-premium w-full">Start Writing</button>
+                    </div>
+                    
+                    <!-- Speaking Card -->
+                    <div class="glass skill-card p-8 text-center" onclick="showPage('speaking')">
+                        <div class="text-6xl mb-4">
+                            <i class="fas fa-microphone-alt text-pink-400"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">Speaking</h3>
+                        <p class="text-gray-300 mb-4">
+                            Record your responses and practice all three parts of the speaking test
+                        </p>
+                        <button class="btn-premium w-full">Start Speaking</button>
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <!-- Features Section -->
+            <div class="mb-20">
+                <h2 class="text-4xl font-bold text-center mb-12">Premium Features</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+                    
+                    <div class="glass-dark p-6 text-center transform hover:scale-105 transition duration-300 cursor-pointer" onclick="showPage('pdf-materials')">
+                        <i class="fas fa-file-pdf text-5xl mb-4 text-red-400"></i>
+                        <h4 class="text-xl font-bold mb-2">PDF Materials</h4>
+                        <p class="text-gray-300">Download and study comprehensive PDF resources</p>
+                    </div>
+                    
+                    <div class="glass-dark p-6 text-center transform hover:scale-105 transition duration-300 cursor-pointer" onclick="showPage('audio-practice')">
+                        <i class="fas fa-volume-up text-5xl mb-4 text-yellow-400"></i>
+                        <h4 class="text-xl font-bold mb-2">Audio Practice</h4>
+                        <p class="text-gray-300">Listen to high-quality audio materials</p>
+                    </div>
+                    
+                    <div class="glass-dark p-6 text-center transform hover:scale-105 transition duration-300 cursor-pointer" onclick="showPage('reading-passages')">
+                        <i class="fas fa-book text-5xl mb-4 text-green-400"></i>
+                        <h4 class="text-xl font-bold mb-2">Reading Passages</h4>
+                        <p class="text-gray-300">Access extensive reading materials</p>
+                    </div>
+                    
+                    <div class="glass-dark p-6 text-center transform hover:scale-105 transition duration-300 cursor-pointer" onclick="showPage('mock-tests')">
+                        <i class="fas fa-clipboard-check text-5xl mb-4 text-blue-400"></i>
+                        <h4 class="text-xl font-bold mb-2">Mock Tests</h4>
+                        <p class="text-gray-300">Practice with realistic IELTS tests</p>
+                    </div>
+                    
+                    <div class="glass-dark p-6 text-center transform hover:scale-105 transition duration-300 cursor-pointer" onclick="showPage('vocabulary')">
+                        <i class="fas fa-spell-check text-5xl mb-4 text-purple-400"></i>
+                        <h4 class="text-xl font-bold mb-2">Vocabulary</h4>
+                        <p class="text-gray-300">Build your vocabulary with key words</p>
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <!-- Call to Action -->
+            <div class="glass p-12 text-center mb-20">
+                <h2 class="text-3xl font-bold mb-4">Ready to Achieve Your Target Score?</h2>
+                <p class="text-xl text-gray-300 mb-6">
+                    Join thousands of successful IELTS candidates who achieved their dreams with IELTS Core
+                </p>
+                <button class="btn-premium" onclick="showPage('dashboard')">
+                    Start Your Journey Today
+                </button>
+            </div>
+            
+        </div>
+    </section>
+    
+    <!-- DASHBOARD PAGE -->
+    <section id="dashboard-page" class="page-section">
+        <div class="container mx-auto px-6">
+            
+            <div class="fade-in">
+                <h1 class="text-5xl font-bold mb-4">
+                    <i class="fas fa-tachometer-alt mr-3"></i>Student Dashboard
+                </h1>
+                <p class="text-xl text-gray-300 mb-12">Track your progress and access your learning materials</p>
+                
+                <!-- Statistics Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                    
+                    <div class="glass p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <i class="fas fa-book-reader text-4xl text-blue-400"></i>
+                            <span class="text-3xl font-bold" id="reading-count">0</span>
+                        </div>
+                        <h3 class="text-lg font-semibold">Reading Passages</h3>
+                        <p class="text-gray-400">Materials available</p>
+                    </div>
+                    
+                    <div class="glass p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <i class="fas fa-headphones text-4xl text-green-400"></i>
+                            <span class="text-3xl font-bold" id="listening-count">0</span>
+                        </div>
+                        <h3 class="text-lg font-semibold">Listening Tracks</h3>
+                        <p class="text-gray-400">Audio materials</p>
+                    </div>
+                    
+                    <div class="glass p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <i class="fas fa-pen text-4xl text-purple-400"></i>
+                            <span class="text-3xl font-bold" id="writing-drafts">0</span>
+                        </div>
+                        <h3 class="text-lg font-semibold">Writing Drafts</h3>
+                        <p class="text-gray-400">Saved responses</p>
+                    </div>
+                    
+                    <div class="glass p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <i class="fas fa-microphone text-4xl text-pink-400"></i>
+                            <span class="text-3xl font-bold" id="speaking-recordings">0</span>
+                        </div>
+                        <h3 class="text-lg font-semibold">Recordings</h3>
+                        <p class="text-gray-400">Speaking practice</p>
+                    </div>
+                    
+                </div>
+                
+                <!-- Progress Section -->
+                <div class="glass p-8 mb-12">
+                    <h2 class="text-2xl font-bold mb-6">Your Progress</h2>
+                    
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-semibold">Listening</span>
+                                <span class="text-gray-400">65%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 65%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-semibold">Reading</span>
+                                <span class="text-gray-400">72%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 72%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-semibold">Writing</span>
+                                <span class="text-gray-400">58%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 58%"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="font-semibold">Speaking</span>
+                                <span class="text-gray-400">80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Quick Access Buttons -->
+                <div class="glass p-8">
+                    <h2 class="text-2xl font-bold mb-6">Quick Access</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                        <button class="btn-premium w-full" onclick="showPage('reading')">
+                            <i class="fas fa-book mr-2"></i>Reading Practice
+                        </button>
+                        <button class="btn-premium w-full" onclick="showPage('listening')">
+                            <i class="fas fa-headphones mr-2"></i>Listening Practice
+                        </button>
+                        <button class="btn-premium w-full" onclick="showPage('writing')">
+                            <i class="fas fa-pen mr-2"></i>Writing Practice
+                        </button>
+                        <button class="btn-premium w-full" onclick="showPage('speaking')">
+                            <i class="fas fa-microphone mr-2"></i>Speaking Practice
+                        </button>
+                    </div>
+                </div>
+                
+            </div>
+            
+        </div>
+    </section>
+    
+    <!-- ADMIN PAGE -->
+    <section id="admin-page" class="page-section">
+        <div class="container mx-auto px-6">
+            
+            <div class="fade-in">
+                <h1 class="text-5xl font-bold mb-4">
+                    <i class="fas fa-cog mr-3"></i>Admin Panel
+                </h1>
+                <p class="text-xl text-gray-300 mb-12">Manage your IELTS materials and content</p>
+                
+                <!-- Reading Materials Upload -->
+                <div class="glass p-8 mb-8">
+                    <h2 class="text-2xl font-bold mb-6 text-purple-400">
+                        <i class="fas fa-book mr-3"></i>Add Reading Materials
+                    </h2>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <label class="block mb-2 font-semibold">Passage Title</label>
+                            <input type="text" id="reading-title" placeholder="Enter reading passage title" class="w-full">
+                        </div>
+                        
+                        <div>
+                            <label class="block mb-2 font-semibold">Reading Passage</label>
+                            <textarea id="reading-passage" rows="8" placeholder="Paste your reading passage here..."></textarea>
+                        </div>
+                        
+                        <div>
+                            <label class="block mb-2 font-semibold">Questions</label>
+                            <textarea id="reading-questions" rows="6" placeholder="Enter questions (one per line)"></textarea>
+                        </div>
+                        
+                        <div>
+                            <label class="block mb-2 font-semibold">Answer Key</label>
+                            <textarea id="reading-answers" rows="4" placeholder="Enter answers (one per line)"></textarea>
+                        </div>
+                        
+                        <div>
+                            <label class="block mb-2 font-semibold">Upload PDF (Optional)</label>
+                            <input type="file" id="reading-pdf" accept=".pdf" class="w-full">
+                        </div>
+                        
+                        <div>
+                            <label class="block mb-2 font-semibold">Upload Image (Optional)</label>
+                            <input type="file" id="reading-image" accept="image/*" class="w-full">
+                            <p class="text-sm text-gray-400 mt-1">For charts, graphs, or diagrams</p>
+                        </div>
+                        
+                        <button class="btn-premium" onclick="saveReadingMaterial()">
+                            <i class="fas fa-save mr-2"></i>Save Reading Material
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Listening Materials Upload -->
+                <div class="glass p-8 mb-8">
+                    <h2 class="text-2xl font-bold mb-6 text-blue-400">
+                        <i class="fas fa-headphones mr-3"></i>Add Listening Materials
+                    </h2>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <label class="block mb-2 font-semibold">Listening Title</label>
+                            <input type="text" id="listening-title" placeholder="Enter listening title" class="w-full">
+                        </div>
+                        
+                        <div>
+                            <label class="block mb-2 font-semibold">Upload Audio (MP3)</label>
+                            <input type="file" id="listening-audio" accept=".mp3,.wav" class="w-full">
+                        </div>
+                        
+                        <div>
+                            <label class="block mb-2 font-semibold">Or Audio URL</label>
+                            <input type="url" id="listening-url" placeholder="https://example.com/audio.mp3" class="w-full">
+                        </div>
+                        
+                        <div>
+                            <label class="block mb-2 font-semibold">Questions</label>
+                            <textarea id="listening-questions" rows="6" placeholder="Enter listening questions"></textarea>
+                        </div>
+                        
+                        <div>
+                            <label class="block mb-2 font-semibold">Answer Key</label>
+                            <textarea id="listening-answers" rows="4" placeholder="Enter answers"></textarea>
+                        </div>
+                        
+                        <div>
+                            <label class="block mb-2 font-semibold">Transcript (Optional)</label>
+                            <textarea id="listening-transcript" rows="6" placeholder="Enter audio transcript here..."></textarea>
+                        </div>
+                        
+                        <div>
+                            <label class="block mb-2 font-semibold">Upload PDF (Optional)</label>
+                            <input type="file" id="listening-pdf" accept=".pdf" class="w-full">
+                        </div>
+                        
+                        <button class="btn-premium" onclick="saveListeningMaterial()">
+                            <i class="fas fa-save mr-2"></i>Save Listening Material
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Writing Tasks Upload -->
+                <div class="glass p-8 mb-8">
+                    <h2 class="text-2xl font-bold mb-6 text-pink-400">
+                        <i class="fas fa-pen mr-3"></i>Add Writing Tasks
+                    </h2>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <label class="block mb-2 font-semibold">Task Type</label>
+                            <select id="writing-task-type" class="w-full bg-white/10 border border-white/20 text-white rounded-lg p-3">
+                                <option value="task1">Task 1</option>
+                                <option value="task2">Task 2</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block mb-2 font-semibold">Task Question</label>
+                            <textarea id="writing-question" rows="4" placeholder="Enter writing task question"></textarea>
+                        </div>
+                        
+                        <div>
+                            <label class="block mb-2 font-semibold">Sample Answer (Optional)</label>
+                            <textarea id="writing-sample" rows="6" placeholder="Enter sample answer"></textarea>
+                        </div>
+                        
+                        <button class="btn-premium" onclick="saveWritingTask()">
+                            <i class="fas fa-save mr-2"></i>Save Writing Task
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Speaking Questions Upload -->
+                <div class="glass p-8 mb-8">
+                    <h2 class="text-2xl font-bold mb-6 text-green-400">
+                        <i class="fas fa-microphone mr-3"></i>Add Speaking Questions
+                    </h2>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <label class="block mb-2 font-semibold">Part</label>
+                            <select id="speaking-part" class="w-full bg-white/10 border border-white/20 text-white rounded-lg p-3">
+                                <option value="part1">Part 1 - Introduction</option>
+                                <option value="part2">Part 2 - Cue Card</option>
+                                <option value="part3">Part 3 - Discussion</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block mb-2 font-semibold">Questions</label>
+                            <textarea id="speaking-questions" rows="6" placeholder="Enter speaking questions (one per line)"></textarea>
+                        </div>
+                        
+                        <button class="btn-premium" onclick="saveSpeakingQuestions()">
+                            <i class="fas fa-save mr-2"></i>Save Speaking Questions
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Admin Settings Section -->
+                <div class="glass p-8 mb-8">
+                    <h2 class="text-2xl font-bold mb-6 text-yellow-400">
+                        <i class="fas fa-user-cog mr-3"></i>Admin Account Settings
+                    </h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Change Username -->
+                        <div class="bg-white/5 p-6 rounded-lg">
+                            <h3 class="text-xl font-bold mb-4">
+                                <i class="fas fa-user-edit mr-2"></i>Change Username
+                            </h3>
+                            <div class="space-y-3">
+                                <div>
+                                    <label class="block mb-2 font-semibold text-sm">Current Username</label>
+                                    <input type="text" id="current-username-display" class="w-full" disabled>
+                                </div>
+                                <div>
+                                    <label class="block mb-2 font-semibold text-sm">New Username</label>
+                                    <input type="text" id="new-username" placeholder="Enter new username" class="w-full">
+                                </div>
+                                <div>
+                                    <label class="block mb-2 font-semibold text-sm">Confirm Password</label>
+                                    <input type="password" id="username-change-password" placeholder="Enter your password" class="w-full">
+                                </div>
+                                <button class="btn-premium w-full" onclick="changeAdminUsername()">
+                                    <i class="fas fa-check mr-2"></i>Update Username
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- Change Password -->
+                        <div class="bg-white/5 p-6 rounded-lg">
+                            <h3 class="text-xl font-bold mb-4">
+                                <i class="fas fa-key mr-2"></i>Change Password
+                            </h3>
+                            <div class="space-y-3">
+                                <div>
+                                    <label class="block mb-2 font-semibold text-sm">Current Password</label>
+                                    <input type="password" id="current-password" placeholder="Enter current password" class="w-full">
+                                </div>
+                                <div>
+                                    <label class="block mb-2 font-semibold text-sm">New Password</label>
+                                    <input type="password" id="new-password" placeholder="Enter new password" class="w-full">
+                                </div>
+                                <div>
+                                    <label class="block mb-2 font-semibold text-sm">Confirm New Password</label>
+                                    <input type="password" id="confirm-new-password" placeholder="Confirm new password" class="w-full">
+                                </div>
+                                <button class="btn-premium w-full" onclick="changeAdminPassword()">
+                                    <i class="fas fa-check mr-2"></i>Update Password
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-6 bg-blue-500/10 border border-blue-500/30 p-4 rounded-lg">
+                        <p class="text-sm text-blue-200">
+                            <i class="fas fa-info-circle mr-2"></i>
+                            <strong>Note:</strong> Changes to username and password are stored securely in your browser's LocalStorage. 
+                            For permanent changes across devices, you may also update the ADMIN_USERNAME and ADMIN_PASSWORD constants in the code.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Clear Data Section -->
+                <div class="glass-dark p-8 border-2 border-red-500">
+                    <h2 class="text-2xl font-bold mb-4 text-red-400">
+                        <i class="fas fa-exclamation-triangle mr-3"></i>Danger Zone
+                    </h2>
+                    <p class="text-gray-300 mb-4">Clear all stored data. This action cannot be undone.</p>
+                    <button class="btn-secondary" onclick="clearAllData()">
+                        <i class="fas fa-trash mr-2"></i>Clear All Data
+                    </button>
+                </div>
+                
+            </div>
+            
+        </div>
+    </section>
+    
+    <!-- READING PAGE -->
+    <section id="reading-page" class="page-section">
+        <div class="container mx-auto px-6">
+            
+            <div class="fade-in">
+                <h1 class="text-5xl font-bold mb-4">
+                    <i class="fas fa-book-open mr-3"></i>Reading Practice
+                </h1>
+                <p class="text-xl text-gray-300 mb-12">Improve your reading skills with comprehensive passages</p>
+                
+                <!-- Reading Materials List -->
+                <div id="reading-materials-list" class="space-y-6">
+                    <!-- Materials will be loaded here -->
+                </div>
+                
+                <!-- No Materials Message -->
+                <div id="no-reading-materials" class="glass p-12 text-center">
+                    <i class="fas fa-book text-6xl mb-4 text-gray-500"></i>
+                    <h3 class="text-2xl font-bold mb-2">No Reading Materials Yet</h3>
+                    <p class="text-gray-400 mb-6">Add reading passages from the Admin panel to get started</p>
+                    <button class="btn-premium" onclick="showPage('admin')">
+                        Go to Admin Panel
+                    </button>
+                </div>
+                
+            </div>
+            
+        </div>
+    </section>
+    
+    <!-- LISTENING PAGE -->
+    <section id="listening-page" class="page-section">
+        <div class="container mx-auto px-6">
+            
+            <div class="fade-in">
+                <h1 class="text-5xl font-bold mb-4">
+                    <i class="fas fa-headphones mr-3"></i>Listening Practice
+                </h1>
+                <p class="text-xl text-gray-300 mb-12">Enhance your listening comprehension skills</p>
+                
+                <!-- Listening Materials List -->
+                <div id="listening-materials-list" class="space-y-6">
+                    <!-- Materials will be loaded here -->
+                </div>
+                
+                <!-- No Materials Message -->
+                <div id="no-listening-materials" class="glass p-12 text-center">
+                    <i class="fas fa-headphones text-6xl mb-4 text-gray-500"></i>
+                    <h3 class="text-2xl font-bold mb-2">No Listening Materials Yet</h3>
+                    <p class="text-gray-400 mb-6">Add listening materials from the Admin panel to get started</p>
+                    <button class="btn-premium" onclick="showPage('admin')">
+                        Go to Admin Panel
+                    </button>
+                </div>
+                
+            </div>
+            
+        </div>
+    </section>
+    
+    <!-- WRITING PAGE -->
+    <section id="writing-page" class="page-section">
+        <div class="container mx-auto px-6">
+            
+            <div class="fade-in">
+                <h1 class="text-5xl font-bold mb-4">
+                    <i class="fas fa-pen-fancy mr-3"></i>Writing Practice
+                </h1>
+                <p class="text-xl text-gray-300 mb-12">Practice IELTS Writing Task 1 and Task 2</p>
+                
+                <!-- Task Selection -->
+                <div class="flex gap-4 mb-8">
+                    <button class="btn-premium" onclick="showWritingTasks('task1')">
+                        Task 1 Questions
+                    </button>
+                    <button class="btn-secondary" onclick="showWritingTasks('task2')">
+                        Task 2 Questions
+                    </button>
+                </div>
+                
+                <!-- Writing Tasks List -->
+                <div id="writing-tasks-list" class="space-y-6 mb-8">
+                    <!-- Tasks will be loaded here -->
+                </div>
+                
+                <!-- No Tasks Message -->
+                <div id="no-writing-tasks" class="glass p-12 text-center">
+                    <i class="fas fa-pen text-6xl mb-4 text-gray-500"></i>
+                    <h3 class="text-2xl font-bold mb-2">No Writing Tasks Yet</h3>
+                    <p class="text-gray-400 mb-6">Add writing tasks from the Admin panel to get started</p>
+                    <button class="btn-premium" onclick="showPage('admin')">
+                        Go to Admin Panel
+                    </button>
+                </div>
+                
+                <!-- Writing Area -->
+                <div class="glass p-8">
+                    <h2 class="text-2xl font-bold mb-4">Your Response</h2>
+                    <textarea id="writing-response" rows="12" placeholder="Type your answer here..." class="mb-4"></textarea>
+                    <div class="flex gap-4">
+                        <button class="btn-premium" onclick="saveWritingDraft()">
+                            <i class="fas fa-save mr-2"></i>Save Draft
+                        </button>
+                        <button class="btn-secondary" onclick="clearWritingResponse()">
+                            <i class="fas fa-eraser mr-2"></i>Clear
+                        </button>
+                    </div>
+                    <p class="text-gray-400 mt-4">Word count: <span id="word-count">0</span></p>
+                </div>
+                
+            </div>
+            
+        </div>
+    </section>
+    
+    <!-- SPEAKING PAGE -->
+    <section id="speaking-page" class="page-section">
+        <div class="container mx-auto px-6">
+            
+            <div class="fade-in">
+                <h1 class="text-5xl font-bold mb-4">
+                    <i class="fas fa-microphone-alt mr-3"></i>Speaking Practice
+                </h1>
+                <p class="text-xl text-gray-300 mb-12">Practice all three parts of the IELTS Speaking test</p>
+                
+                <!-- Part Selection -->
+                <div class="flex gap-4 mb-8">
+                    <button class="btn-premium" onclick="showSpeakingPart('part1')">
+                        Part 1
+                    </button>
+                    <button class="btn-premium" onclick="showSpeakingPart('part2')">
+                        Part 2
+                    </button>
+                    <button class="btn-premium" onclick="showSpeakingPart('part3')">
+                        Part 3
+                    </button>
+                </div>
+                
+                <!-- Speaking Questions List -->
+                <div id="speaking-questions-list" class="glass p-8 mb-8">
+                    <!-- Questions will be loaded here -->
+                </div>
+                
+                <!-- No Questions Message -->
+                <div id="no-speaking-questions" class="glass p-12 text-center mb-8">
+                    <i class="fas fa-microphone text-6xl mb-4 text-gray-500"></i>
+                    <h3 class="text-2xl font-bold mb-2">No Speaking Questions Yet</h3>
+                    <p class="text-gray-400 mb-6">Add speaking questions from the Admin panel to get started</p>
+                    <button class="btn-premium" onclick="showPage('admin')">
+                        Go to Admin Panel
+                    </button>
+                </div>
+                
+                <!-- Voice Recording Section -->
+                <div class="glass p-8">
+                    <h2 class="text-2xl font-bold mb-6">
+                        <i class="fas fa-record-vinyl mr-3"></i>Record Your Response
+                    </h2>
+                    
+                    <div class="text-center mb-6">
+                        <button id="record-btn" class="btn-premium text-lg px-8 py-4" onclick="toggleRecording()">
+                            <i class="fas fa-microphone mr-2"></i>Start Recording
+                        </button>
+                        <p class="text-gray-400 mt-4">Recording time: <span id="recording-time">0:00</span></p>
+                    </div>
+                    
+                    <!-- Recordings List -->
+                    <div id="recordings-list" class="mt-8">
+                        <h3 class="text-xl font-bold mb-4">Your Recordings</h3>
+                        <div id="recordings-container" class="space-y-4">
+                            <!-- Recordings will appear here -->
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+            
+        </div>
+    </section>
+    
+    <!-- PDF MATERIALS PAGE -->
+    <section id="pdf-materials-page" class="page-section">
+        <div class="container mx-auto px-6">
+            <div class="fade-in">
+                <h1 class="text-5xl font-bold mb-4">
+                    <i class="fas fa-file-pdf mr-3"></i>PDF Materials
+                </h1>
+                <p class="text-xl text-gray-300 mb-12">Download and study comprehensive PDF resources</p>
+                
+                <div id="pdf-materials-list" class="space-y-6">
+                    <!-- PDF materials will be loaded here -->
+                </div>
+                
+                <div id="no-pdf-materials" class="glass p-12 text-center">
+                    <i class="fas fa-file-pdf text-6xl mb-4 text-gray-500"></i>
+                    <h3 class="text-2xl font-bold mb-2">No PDF Materials Yet</h3>
+                    <p class="text-gray-400 mb-6">PDF files uploaded in Reading and Listening modules will appear here</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- AUDIO PRACTICE PAGE -->
+    <section id="audio-practice-page" class="page-section">
+        <div class="container mx-auto px-6">
+            <div class="fade-in">
+                <h1 class="text-5xl font-bold mb-4">
+                    <i class="fas fa-volume-up mr-3"></i>Audio Practice
+                </h1>
+                <p class="text-xl text-gray-300 mb-12">Listen to high-quality audio materials</p>
+                
+                <div id="audio-practice-list" class="space-y-6">
+                    <!-- Audio materials will be loaded here -->
+                </div>
+                
+                <div id="no-audio-practice" class="glass p-12 text-center">
+                    <i class="fas fa-volume-up text-6xl mb-4 text-gray-500"></i>
+                    <h3 class="text-2xl font-bold mb-2">No Audio Materials Yet</h3>
+                    <p class="text-gray-400 mb-6">Audio files uploaded in the Listening module will appear here</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- READING PASSAGES PAGE -->
+    <section id="reading-passages-page" class="page-section">
+        <div class="container mx-auto px-6">
+            <div class="fade-in">
+                <h1 class="text-5xl font-bold mb-4">
+                    <i class="fas fa-book mr-3"></i>Reading Passages
+                </h1>
+                <p class="text-xl text-gray-300 mb-12">Access extensive reading materials</p>
+                
+                <div id="reading-passages-list" class="space-y-6">
+                    <!-- Reading passages will be loaded here -->
+                </div>
+                
+                <div id="no-reading-passages" class="glass p-12 text-center">
+                    <i class="fas fa-book text-6xl mb-4 text-gray-500"></i>
+                    <h3 class="text-2xl font-bold mb-2">No Reading Passages Yet</h3>
+                    <p class="text-gray-400 mb-6">Reading passages from the Reading module will appear here</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- MOCK TESTS PAGE -->
+    <section id="mock-tests-page" class="page-section">
+        <div class="container mx-auto px-6">
+            <div class="fade-in">
+                <h1 class="text-5xl font-bold mb-4">
+                    <i class="fas fa-clipboard-check mr-3"></i>Mock Tests
+                </h1>
+                <p class="text-xl text-gray-300 mb-12">Practice with realistic IELTS tests</p>
+                
+                <div id="mock-tests-list" class="space-y-6">
+                    <!-- Mock tests will be loaded here -->
+                </div>
+                
+                <div id="no-mock-tests" class="glass p-12 text-center">
+                    <i class="fas fa-clipboard-check text-6xl mb-4 text-gray-500"></i>
+                    <h3 class="text-2xl font-bold mb-2">No Mock Tests Yet</h3>
+                    <p class="text-gray-400 mb-6">Complete IELTS mock tests will appear here when added</p>
+                    <button class="btn-premium" onclick="showPage('admin')">
+                        Add Mock Tests
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- VOCABULARY PAGE -->
+    <section id="vocabulary-page" class="page-section">
+        <div class="container mx-auto px-6">
+            <div class="fade-in">
+                <h1 class="text-5xl font-bold mb-4">
+                    <i class="fas fa-spell-check mr-3"></i>Vocabulary
+                </h1>
+                <p class="text-xl text-gray-300 mb-12">Build your vocabulary with key words</p>
+                
+                <div id="vocabulary-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Vocabulary items will be loaded here -->
+                </div>
+                
+                <div id="no-vocabulary" class="glass p-12 text-center">
+                    <i class="fas fa-spell-check text-6xl mb-4 text-gray-500"></i>
+                    <h3 class="text-2xl font-bold mb-2">No Vocabulary Yet</h3>
+                    <p class="text-gray-400 mb-6">Add vocabulary lists from the Admin panel to get started</p>
+                    <button class="btn-premium" onclick="showPage('admin')">
+                        Add Vocabulary
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="mt-20 py-8">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="mb-4 md:mb-0">
+                    <p class="text-lg">Created by <span class="font-bold text-purple-400">Shair Islam</span></p>
+                </div>
+                <div>
+                    <a href="https://www.facebook.com/share/1JgLnEPVzA/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="btn-premium inline-flex items-center">
+                        <i class="fab fa-facebook mr-2"></i>Follow on Facebook
+                    </a>
+                </div>
+            </div>
+            <div class="text-center mt-6 text-gray-400">
+                <p>&copy; 2024 IELTS Core. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- JavaScript -->
+    <script>
+        // ============================================
+        // NAVIGATION AND PAGE SWITCHING
+        // ============================================
+        
+        /**
+         * Show specific page and hide others
+         * Updates navigation active states
+         */
+        function showPage(pageName) {
+            // Check if trying to access admin page
+            if (pageName === 'admin') {
+                if (!checkAdminAccess()) {
+                    return; // Don't proceed if not logged in
+                }
+            }
+            
+            // Hide all pages
+            const pages = document.querySelectorAll('.page-section');
+            pages.forEach(page => {
+                page.classList.remove('active');
+            });
+            
+            // Show selected page
+            const selectedPage = document.getElementById(pageName + '-page');
+            if (selectedPage) {
+                selectedPage.classList.add('active');
+            }
+            
+            // Update navigation active state
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+            });
+            event.target.closest('.nav-link')?.classList.add('active');
+            
+            // Load content for specific pages
+            if (pageName === 'reading') {
+                loadReadingMaterials();
+            } else if (pageName === 'listening') {
+                loadListeningMaterials();
+            } else if (pageName === 'writing') {
+                showWritingTasks('task1');
+            } else if (pageName === 'speaking') {
+                showSpeakingPart('part1');
+            } else if (pageName === 'dashboard') {
+                updateDashboardStats();
+            } else if (pageName === 'pdf-materials') {
+                loadPDFMaterials();
+            } else if (pageName === 'audio-practice') {
+                loadAudioPractice();
+            } else if (pageName === 'reading-passages') {
+                loadReadingPassages();
+            } else if (pageName === 'mock-tests') {
+                loadMockTests();
+            } else if (pageName === 'vocabulary') {
+                loadVocabulary();
+            }
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+        }
+        
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const navMenu = document.getElementById('nav-menu');
+            navMenu.classList.toggle('hidden');
+        });
+
+        /**
+         * Generate unique item ID for all modules
+         */
+        function generateUniqueId() {
+            return Date.now() + Math.floor(Math.random() * 1000);
+        }
+
+        /**
+         * Ensure all existing items have a unique ID for safe delete actions
+         */
+        function ensureAllItemsHaveUniqueIds() {
+            const arrayKeys = ['readingMaterials', 'listeningMaterials', 'writingTasks', 'writingDrafts', 'speakingRecordings', 'vocabulary', 'grammar', 'mockTests', 'resources'];
+
+            arrayKeys.forEach(key => {
+                const items = JSON.parse(localStorage.getItem(key) || '[]');
+                let changed = false;
+                const seen = new Set();
+
+                items.forEach(item => {
+                    if (!item.id || seen.has(String(item.id))) {
+                        item.id = generateUniqueId();
+                        changed = true;
+                    }
+                    seen.add(String(item.id));
+                });
+
+                if (changed) {
+                    localStorage.setItem(key, JSON.stringify(items));
+                }
+            });
+
+            // speakingQuestions is an object with part arrays
+            const speakingQuestions = JSON.parse(localStorage.getItem('speakingQuestions') || '{}');
+            let speakingChanged = false;
+            Object.keys(speakingQuestions).forEach(part => {
+                const seen = new Set();
+                speakingQuestions[part].forEach(item => {
+                    if (!item.id || seen.has(String(item.id))) {
+                        item.id = generateUniqueId();
+                        speakingChanged = true;
+                    }
+                    seen.add(String(item.id));
+                });
+            });
+            if (speakingChanged) {
+                localStorage.setItem('speakingQuestions', JSON.stringify(speakingQuestions));
+            }
+        }
+        
+        // ============================================
+        // ADMIN PANEL - SAVE FUNCTIONS
+        // ============================================
+        
+        /**
+         * Save reading material to LocalStorage
+         */
+        function saveReadingMaterial() {
+            const title = document.getElementById('reading-title').value;
+            const passage = document.getElementById('reading-passage').value;
+            const questions = document.getElementById('reading-questions').value;
+            const answers = document.getElementById('reading-answers').value;
+            const pdfInput = document.getElementById('reading-pdf');
+            const imageInput = document.getElementById('reading-image');
+            
+            if (!title || !passage) {
+                alert('Please enter title and passage');
+                return;
+            }
+            
+            // Get existing materials
+            let materials = JSON.parse(localStorage.getItem('readingMaterials') || '[]');
+            
+            // Create new material object
+            const material = {
+                id: generateUniqueId(),
+                title: title,
+                passage: passage,
+                questions: questions.split('\n').filter(q => q.trim()),
+                answers: answers.split('\n').filter(a => a.trim()),
+                pdfName: pdfInput.files[0]?.name || null,
+                imageName: imageInput.files[0]?.name || null,
+                date: new Date().toISOString()
+            };
+            
+            // Handle PDF and Image files (convert to base64 for storage)
+            const filesToProcess = [];
+            
+            if (pdfInput.files[0]) {
+                filesToProcess.push({type: 'pdf', file: pdfInput.files[0]});
+            }
+            
+            if (imageInput.files[0]) {
+                filesToProcess.push({type: 'image', file: imageInput.files[0]});
+            }
+            
+            if (filesToProcess.length > 0) {
+                let processed = 0;
+                
+                filesToProcess.forEach(item => {
+                    const reader = new FileReader();
+                    reader.onload = function(e) {
+                        if (item.type === 'pdf') {
+                            material.pdfData = e.target.result;
+                        } else if (item.type === 'image') {
+                            material.imageData = e.target.result;
+                        }
+                        
+                        processed++;
+                        
+                        if (processed === filesToProcess.length) {
+                            materials.push(material);
+                            localStorage.setItem('readingMaterials', JSON.stringify(materials));
+                            alert('✅ Reading material saved successfully!');
+                            clearReadingForm();
+                            loadReadingMaterials();
+                        }
+                    };
+                    reader.readAsDataURL(item.file);
+                });
+            } else {
+                materials.push(material);
+                localStorage.setItem('readingMaterials', JSON.stringify(materials));
+                alert('✅ Reading material saved successfully!');
+                clearReadingForm();
+                loadReadingMaterials();
+            }
+        }
+        
+        function clearReadingForm() {
+            document.getElementById('reading-title').value = '';
+            document.getElementById('reading-passage').value = '';
+            document.getElementById('reading-questions').value = '';
+            document.getElementById('reading-answers').value = '';
+            document.getElementById('reading-pdf').value = '';
+            document.getElementById('reading-image').value = '';
+        }
+        
+        /**
+         * Save listening material to LocalStorage
+         */
+        function saveListeningMaterial() {
+            const title = document.getElementById('listening-title').value;
+            const audioInput = document.getElementById('listening-audio');
+            const audioUrl = document.getElementById('listening-url').value;
+            const questions = document.getElementById('listening-questions').value;
+            const answers = document.getElementById('listening-answers').value;
+            
+            if (!title) {
+                alert('Please enter a title');
+                return;
+            }
+            
+            if (!audioInput.files[0] && !audioUrl) {
+                alert('Please upload an audio file or provide a URL');
+                return;
+            }
+            
+            let materials = JSON.parse(localStorage.getItem('listeningMaterials') || '[]');
+            
+            const material = {
+                id: generateUniqueId(),
+                title: title,
+                questions: questions.split('\n').filter(q => q.trim()),
+                answers: answers.split('\n').filter(a => a.trim()),
+                audioUrl: audioUrl || null,
+                audioName: audioInput.files[0]?.name || null,
+                date: new Date().toISOString()
+            };
+            
+            // Handle audio file
+            if (audioInput.files[0]) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    material.audioData = e.target.result;
+                    materials.push(material);
+                    localStorage.setItem('listeningMaterials', JSON.stringify(materials));
+                    alert('Listening material saved successfully!');
+                    clearListeningForm();
+                };
+                reader.readAsDataURL(audioInput.files[0]);
+            } else {
+                materials.push(material);
+                localStorage.setItem('listeningMaterials', JSON.stringify(materials));
+                alert('Listening material saved successfully!');
+                clearListeningForm();
+            }
+        }
+        
+        function clearListeningForm() {
+            document.getElementById('listening-title').value = '';
+            document.getElementById('listening-audio').value = '';
+            document.getElementById('listening-url').value = '';
+            document.getElementById('listening-questions').value = '';
+            document.getElementById('listening-answers').value = '';
+        }
+        
+        /**
+         * Save writing task to LocalStorage
+         */
+        function saveWritingTask() {
+            const taskType = document.getElementById('writing-task-type').value;
+            const question = document.getElementById('writing-question').value;
+            const sample = document.getElementById('writing-sample').value;
+            
+            if (!question) {
+                alert('Please enter a question');
+                return;
+            }
+            
+            let tasks = JSON.parse(localStorage.getItem('writingTasks') || '[]');
+            
+            const task = {
+                id: generateUniqueId(),
+                type: taskType,
+                question: question,
+                sample: sample,
+                date: new Date().toISOString()
+            };
+            
+            tasks.push(task);
+            localStorage.setItem('writingTasks', JSON.stringify(tasks));
+            alert('Writing task saved successfully!');
+            clearWritingForm();
+        }
+        
+        function clearWritingForm() {
+            document.getElementById('writing-question').value = '';
+            document.getElementById('writing-sample').value = '';
+        }
+        
+        /**
+         * Save speaking questions to LocalStorage
+         */
+        function saveSpeakingQuestions() {
+            const part = document.getElementById('speaking-part').value;
+            const questions = document.getElementById('speaking-questions').value;
+            
+            if (!questions) {
+                alert('Please enter questions');
+                return;
+            }
+            
+            let allQuestions = JSON.parse(localStorage.getItem('speakingQuestions') || '{}');
+            
+            if (!allQuestions[part]) {
+                allQuestions[part] = [];
+            }
+            
+            const questionSet = {
+                id: generateUniqueId(),
+                questions: questions.split('\n').filter(q => q.trim()),
+                date: new Date().toISOString()
+            };
+            
+            allQuestions[part].push(questionSet);
+            localStorage.setItem('speakingQuestions', JSON.stringify(allQuestions));
+            alert('Speaking questions saved successfully!');
+            document.getElementById('speaking-questions').value = '';
+        }
+        
+        /**
+         * Clear all data from LocalStorage
+         */
+        function clearAllData() {
+            if (confirm('⚠️ WARNING: This will delete ALL data from ALL modules!\n\nThis includes:\n- All Reading materials\n- All Listening materials\n- All Writing tasks\n- All Speaking questions\n- All saved drafts and recordings\n\nThis action CANNOT be undone!\n\nAre you absolutely sure?')) {
+                if (confirm('FINAL CONFIRMATION: Delete everything?')) {
+                    localStorage.clear();
+                    alert('✅ All data cleared successfully!');
+                    location.reload();
+                }
+            }
+        }
+        
+        // ============================================
+        // SAFE DELETE FUNCTIONS (ITEM-BASED)
+        // ============================================
+
+        let pendingDeleteHandler = null;
+
+        /**
+         * Show delete confirmation popup with Cancel/Delete buttons
+         */
+        function showDeleteConfirm(onDelete, message = 'Are you sure you want to delete this item?') {
+            pendingDeleteHandler = onDelete;
+            const modal = document.getElementById('delete-confirm-modal');
+            const messageEl = document.getElementById('delete-confirm-message');
+            if (messageEl) {
+                messageEl.textContent = message;
+            }
+            modal.classList.remove('hidden');
+        }
+
+        /**
+         * Close delete confirmation popup
+         */
+        function closeDeleteConfirmModal() {
+            document.getElementById('delete-confirm-modal').classList.add('hidden');
+            pendingDeleteHandler = null;
+        }
+
+        /**
+         * Confirm delete action from popup
+         */
+        function confirmDeleteAction() {
+            let deleted = true;
+            if (typeof pendingDeleteHandler === 'function') {
+                deleted = pendingDeleteHandler();
+            }
+            closeDeleteConfirmModal();
+            if (deleted) {
+                alert('Item deleted successfully.');
+            } else {
+                alert('Item not found.');
+            }
+        }
+
+        /**
+         * Delete one item by unique ID from array storage key
+         */
+        function deleteFromArrayStorageById(storageKey, itemId) {
+            const items = JSON.parse(localStorage.getItem(storageKey) || '[]');
+            const updatedItems = items.filter(item => String(item.id) !== String(itemId));
+            localStorage.setItem(storageKey, JSON.stringify(updatedItems));
+            return updatedItems.length !== items.length;
+        }
+
+        /**
+         * Reading delete: only selected reading item
+         */
+        function deleteReadingMaterial(id) {
+            showDeleteConfirm(() => {
+                const deleted = deleteFromArrayStorageById('readingMaterials', id);
+                loadReadingMaterials();
+                loadReadingPassages();
+                loadPDFMaterials();
+                updateDashboardStats();
+                return deleted;
+            });
+        }
+
+        /**
+         * Listening delete: only selected listening item
+         */
+        function deleteListeningMaterial(id) {
+            showDeleteConfirm(() => {
+                const deleted = deleteFromArrayStorageById('listeningMaterials', id);
+                loadListeningMaterials();
+                loadAudioPractice();
+                loadPDFMaterials();
+                updateDashboardStats();
+                return deleted;
+            });
+        }
+
+        /**
+         * Writing delete: only selected writing item
+         */
+        function deleteWritingTask(id) {
+            showDeleteConfirm(() => {
+                const deleted = deleteFromArrayStorageById('writingTasks', id);
+                showWritingTasks(currentWritingTaskType);
+                updateDashboardStats();
+                return deleted;
+            });
+        }
+
+        /**
+         * Speaking delete: only selected speaking item in one part
+         */
+        function deleteSpeakingQuestions(part, id) {
+            showDeleteConfirm(() => {
+                const allQuestions = JSON.parse(localStorage.getItem('speakingQuestions') || '{}');
+                if (!allQuestions[part]) {
+                    allQuestions[part] = [];
+                }
+                const beforeCount = allQuestions[part].length;
+                allQuestions[part] = allQuestions[part].filter(item => String(item.id) !== String(id));
+                localStorage.setItem('speakingQuestions', JSON.stringify(allQuestions));
+                showSpeakingPart(part);
+                updateDashboardStats();
+                return allQuestions[part].length !== beforeCount;
+            });
+        }
+
+        /**
+         * Vocabulary delete: only selected vocabulary item
+         */
+        function deleteVocabularyItem(id) {
+            showDeleteConfirm(() => {
+                const deleted = deleteFromArrayStorageById('vocabulary', id);
+                loadVocabulary();
+                return deleted;
+            });
+        }
+
+        /**
+         * Grammar delete: only selected grammar item
+         */
+        function deleteGrammarItem(id) {
+            showDeleteConfirm(() => {
+                const deleted = deleteFromArrayStorageById('grammar', id);
+                if (typeof loadGrammar === 'function') {
+                    loadGrammar();
+                }
+                return deleted;
+            });
+        }
+
+        /**
+         * Mock test delete: only selected mock test item
+         */
+        function deleteMockTest(id) {
+            showDeleteConfirm(() => {
+                const deleted = deleteFromArrayStorageById('mockTests', id);
+                loadMockTests();
+                return deleted;
+            });
+        }
+
+        /**
+         * Resource delete: only selected generic resource item
+         */
+        function deleteResourceItem(id) {
+            showDeleteConfirm(() => {
+                const deleted = deleteFromArrayStorageById('resources', id);
+                if (typeof loadResources === 'function') {
+                    loadResources();
+                }
+                return deleted;
+            });
+        }
+        
+        // ============================================
+        // READING PAGE FUNCTIONS
+        // ============================================
+        
+        /**
+         * Load and display reading materials
+         */
+        function loadReadingMaterials() {
+            const materials = JSON.parse(localStorage.getItem('readingMaterials') || '[]');
+            const container = document.getElementById('reading-materials-list');
+            const noMaterials = document.getElementById('no-reading-materials');
+            
+            if (materials.length === 0) {
+                container.innerHTML = '';
+                noMaterials.style.display = 'block';
+                return;
+            }
+            
+            noMaterials.style.display = 'none';
+            container.innerHTML = materials.map(material => `
+                <div class="glass p-8">
+                    <div class="flex justify-between items-start mb-4">
+                        <h2 class="text-3xl font-bold text-purple-400">${material.title}</h2>
+                        <div class="flex gap-2">
+                            ${material.pdfName ? `
+                                <button class="btn-secondary" onclick="downloadPDF(${material.id})">
+                                    <i class="fas fa-download mr-2"></i>Download PDF
+                                </button>
+                            ` : ''}
+                            <button class="btn-secondary" onclick="deleteReadingMaterial(${material.id})">
+                                <i class="fas fa-trash mr-2"></i>Delete
+                            </button>
+                        </div>
+                    </div>
+                    
+                    ${material.imageData ? `
+                        <div class="mb-6">
+                            <h3 class="text-xl font-semibold mb-3">Chart/Diagram:</h3>
+                            <div class="bg-white/5 p-4 rounded-lg">
+                                <img src="${material.imageData}" alt="${material.imageName}" class="max-w-full h-auto rounded-lg">
+                            </div>
+                        </div>
+                    ` : ''}
+                    
+                    <div class="mb-6">
+                        <h3 class="text-xl font-semibold mb-3">Reading Passage:</h3>
+                        <div class="bg-white/5 p-6 rounded-lg text-gray-200 leading-relaxed">
+                            ${material.passage.replace(/\n/g, '<br>')}
+                        </div>
+                    </div>
+                    
+                    ${material.questions.length > 0 ? `
+                        <div class="mb-6">
+                            <h3 class="text-xl font-semibold mb-3">Questions:</h3>
+                            <ol class="list-decimal list-inside space-y-2">
+                                ${material.questions.map(q => `<li class="text-gray-200">${q}</li>`).join('')}
+                            </ol>
+                        </div>
+                    ` : ''}
+                    
+                    ${material.answers.length > 0 ? `
+                        <div>
+                            <button class="btn-premium mb-4" onclick="toggleAnswers(${material.id})">
+                                <i class="fas fa-eye mr-2"></i>Show Answers
+                            </button>
+                            <div id="answers-${material.id}" class="hidden bg-green-900/30 p-6 rounded-lg border border-green-500">
+                                <h3 class="text-xl font-semibold mb-3 text-green-400">Answer Key:</h3>
+                                <ol class="list-decimal list-inside space-y-2">
+                                    ${material.answers.map(a => `<li class="text-gray-200">${a}</li>`).join('')}
+                                </ol>
+                            </div>
+                        </div>
+                    ` : ''}
+                </div>
+            `).join('');
+        }
+        
+        function toggleAnswers(id) {
+            const answersDiv = document.getElementById(`answers-${id}`);
+            answersDiv.classList.toggle('hidden');
+        }
+        
+        function downloadPDF(id) {
+            const materials = JSON.parse(localStorage.getItem('readingMaterials') || '[]');
+            const material = materials.find(m => m.id === id);
+            
+            if (material && material.pdfData) {
+                const link = document.createElement('a');
+                link.href = material.pdfData;
+                link.download = material.pdfName;
+                link.click();
+            }
+        }
+        
+        // ============================================
+        // LISTENING PAGE FUNCTIONS
+        // ============================================
+        
+        /**
+         * Load and display listening materials
+         */
+        function loadListeningMaterials() {
+            const materials = JSON.parse(localStorage.getItem('listeningMaterials') || '[]');
+            const container = document.getElementById('listening-materials-list');
+            const noMaterials = document.getElementById('no-listening-materials');
+            
+            if (materials.length === 0) {
+                container.innerHTML = '';
+                noMaterials.style.display = 'block';
+                return;
+            }
+            
+            noMaterials.style.display = 'none';
+            container.innerHTML = materials.map(material => {
+                const audioSrc = material.audioData || material.audioUrl;
+                return `
+                    <div class="glass p-8">
+                        <div class="flex justify-between items-start mb-6">
+                            <h2 class="text-3xl font-bold text-blue-400">${material.title}</h2>
+                            <button class="btn-secondary" onclick="deleteListeningMaterial(${material.id})">
+                                <i class="fas fa-trash mr-2"></i>Delete
+                            </button>
+                        </div>
+                        
+                        ${audioSrc ? `
+                            <div class="mb-6 bg-white/5 p-6 rounded-lg">
+                                <h3 class="text-xl font-semibold mb-3">
+                                    <i class="fas fa-play-circle mr-2"></i>Audio Player:
+                                </h3>
+                                <audio controls class="w-full">
+                                    <source src="${audioSrc}" type="audio/mpeg">
+                                    Your browser does not support the audio element.
+                                </audio>
+                            </div>
+                        ` : ''}
+                        
+                        ${material.questions.length > 0 ? `
+                            <div class="mb-6">
+                                <h3 class="text-xl font-semibold mb-3">Questions:</h3>
+                                <ol class="list-decimal list-inside space-y-2">
+                                    ${material.questions.map(q => `<li class="text-gray-200">${q}</li>`).join('')}
+                                </ol>
+                            </div>
+                        ` : ''}
+                        
+                        ${material.answers.length > 0 ? `
+                            <div>
+                                <button class="btn-premium mb-4" onclick="toggleAnswers(${material.id})">
+                                    <i class="fas fa-eye mr-2"></i>Show Answers
+                                </button>
+                                <div id="answers-${material.id}" class="hidden bg-green-900/30 p-6 rounded-lg border border-green-500">
+                                    <h3 class="text-xl font-semibold mb-3 text-green-400">Answer Key:</h3>
+                                    <ol class="list-decimal list-inside space-y-2">
+                                        ${material.answers.map(a => `<li class="text-gray-200">${a}</li>`).join('')}
+                                    </ol>
+                                </div>
+                            </div>
+                        ` : ''}
+                    </div>
+                `;
+            }).join('');
+        }
+        
+        // ============================================
+        // WRITING PAGE FUNCTIONS
+        // ============================================
+        
+        /**
+         * Show writing tasks by type
+         */
+        let currentWritingTaskType = 'task1';
+
+        function showWritingTasks(taskType) {
+            currentWritingTaskType = taskType;
+            const tasks = JSON.parse(localStorage.getItem('writingTasks') || '[]');
+            const filteredTasks = tasks.filter(task => task.type === taskType);
+            const container = document.getElementById('writing-tasks-list');
+            const noTasks = document.getElementById('no-writing-tasks');
+            
+            if (filteredTasks.length === 0) {
+                container.innerHTML = '';
+                noTasks.style.display = 'block';
+                return;
+            }
+            
+            noTasks.style.display = 'none';
+            container.innerHTML = filteredTasks.map(task => `
+                <div class="glass p-8">
+                    <div class="flex justify-between items-start mb-4">
+                        <h2 class="text-2xl font-bold text-pink-400">
+                            ${task.type === 'task1' ? 'Writing Task 1' : 'Writing Task 2'}
+                        </h2>
+                        <button class="btn-secondary" onclick="deleteWritingTask(${task.id})">
+                            <i class="fas fa-trash mr-2"></i>Delete
+                        </button>
+                    </div>
+                    <div class="bg-white/5 p-6 rounded-lg mb-4">
+                        <p class="text-gray-200 leading-relaxed">${task.question}</p>
+                    </div>
+                    ${task.sample ? `
+                        <button class="btn-premium" onclick="toggleSample(${task.id})">
+                            <i class="fas fa-eye mr-2"></i>View Sample Answer
+                        </button>
+                        <div id="sample-${task.id}" class="hidden mt-4 bg-green-900/30 p-6 rounded-lg border border-green-500">
+                            <h3 class="text-xl font-semibold mb-3 text-green-400">Sample Answer:</h3>
+                            <p class="text-gray-200 leading-relaxed">${task.sample.replace(/\n/g, '<br>')}</p>
+                        </div>
+                    ` : ''}
+                </div>
+            `).join('');
+        }
+        
+        function toggleSample(id) {
+            const sampleDiv = document.getElementById(`sample-${id}`);
+            sampleDiv.classList.toggle('hidden');
+        }
+        
+        /**
+         * Save writing draft
+         */
+        function saveWritingDraft() {
+            const response = document.getElementById('writing-response').value;
+            
+            if (!response) {
+                alert('Please write something before saving');
+                return;
+            }
+            
+            let drafts = JSON.parse(localStorage.getItem('writingDrafts') || '[]');
+            
+            const draft = {
+                id: generateUniqueId(),
+                content: response,
+                date: new Date().toISOString()
+            };
+            
+            drafts.push(draft);
+            localStorage.setItem('writingDrafts', JSON.stringify(drafts));
+            alert('Draft saved successfully!');
+        }
+        
+        function clearWritingResponse() {
+            if (confirm('Are you sure you want to clear your response?')) {
+                document.getElementById('writing-response').value = '';
+                updateWordCount();
+            }
+        }
+        
+        // Word counter
+        document.getElementById('writing-response')?.addEventListener('input', updateWordCount);
+        
+        function updateWordCount() {
+            const text = document.getElementById('writing-response').value;
+            const words = text.trim().split(/\s+/).filter(word => word.length > 0);
+            document.getElementById('word-count').textContent = words.length;
+        }
+        
+        // ============================================
+        // SPEAKING PAGE FUNCTIONS
+        // ============================================
+        
+        /**
+         * Show speaking questions by part
+         */
+        function showSpeakingPart(part) {
+            const allQuestions = JSON.parse(localStorage.getItem('speakingQuestions') || '{}');
+            const questions = allQuestions[part] || [];
+            const container = document.getElementById('speaking-questions-list');
+            const noQuestions = document.getElementById('no-speaking-questions');
+            
+            if (questions.length === 0) {
+                container.innerHTML = '';
+                noQuestions.style.display = 'block';
+                return;
+            }
+            
+            noQuestions.style.display = 'none';
+            
+            const partTitles = {
+                'part1': 'Part 1 - Introduction and Interview',
+                'part2': 'Part 2 - Individual Long Turn (Cue Card)',
+                'part3': 'Part 3 - Two-way Discussion'
+            };
+            
+            container.innerHTML = `
+                <h2 class="text-2xl font-bold text-green-400 mb-6">${partTitles[part]}</h2>
+                ${questions.map(set => `
+                    <div class="bg-white/5 p-6 rounded-lg mb-4">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="font-semibold text-lg">Question Set</h3>
+                            <button class="btn-secondary text-sm px-3 py-1" onclick="deleteSpeakingQuestions('${part}', ${set.id})">
+                                <i class="fas fa-trash mr-1"></i>Delete
+                            </button>
+                        </div>
+                        <ol class="list-decimal list-inside space-y-3">
+                            ${set.questions.map(q => `<li class="text-gray-200">${q}</li>`).join('')}
+                        </ol>
+                    </div>
+                `).join('')}
+            `;
+        }
+        
+        // ============================================
+        // VOICE RECORDING FUNCTIONS
+        // ============================================
+        
+        let mediaRecorder;
+        let audioChunks = [];
+        let recordingInterval;
+        let recordingSeconds = 0;
+        
+        /**
+         * Toggle recording on/off
+         */
+        async function toggleRecording() {
+            const btn = document.getElementById('record-btn');
+            
+            if (mediaRecorder && mediaRecorder.state === 'recording') {
+                // Stop recording
+                mediaRecorder.stop();
+                btn.innerHTML = '<i class="fas fa-microphone mr-2"></i>Start Recording';
+                btn.classList.remove('btn-secondary');
+                btn.classList.add('btn-premium');
+                clearInterval(recordingInterval);
+            } else {
+                // Start recording
+                try {
+                    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+                    mediaRecorder = new MediaRecorder(stream);
+                    audioChunks = [];
+                    recordingSeconds = 0;
+                    
+                    mediaRecorder.ondataavailable = (event) => {
+                        audioChunks.push(event.data);
+                    };
+                    
+                    mediaRecorder.onstop = () => {
+                        const audioBlob = new Blob(audioChunks, { type: 'audio/wav' });
+                        saveRecording(audioBlob);
+                        stream.getTracks().forEach(track => track.stop());
+                    };
+                    
+                    mediaRecorder.start();
+                    btn.innerHTML = '<i class="fas fa-stop mr-2"></i>Stop Recording';
+                    btn.classList.remove('btn-premium');
+                    btn.classList.add('btn-secondary');
+                    
+                    // Update recording time
+                    recordingInterval = setInterval(() => {
+                        recordingSeconds++;
+                        const minutes = Math.floor(recordingSeconds / 60);
+                        const seconds = recordingSeconds % 60;
+                        document.getElementById('recording-time').textContent = 
+                            `${minutes}:${seconds.toString().padStart(2, '0')}`;
+                    }, 1000);
+                    
+                } catch (error) {
+                    alert('Error accessing microphone: ' + error.message);
+                }
+            }
+        }
+        
+        /**
+         * Save recording to LocalStorage
+         */
+        function saveRecording(audioBlob) {
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                let recordings = JSON.parse(localStorage.getItem('speakingRecordings') || '[]');
+                
+                const recording = {
+                    id: generateUniqueId(),
+                    audioData: e.target.result,
+                    duration: recordingSeconds,
+                    date: new Date().toISOString()
+                };
+                
+                recordings.push(recording);
+                localStorage.setItem('speakingRecordings', JSON.stringify(recordings));
+                displayRecordings();
+                document.getElementById('recording-time').textContent = '0:00';
+            };
+            reader.readAsDataURL(audioBlob);
+        }
+        
+        /**
+         * Display saved recordings
+         */
+        function displayRecordings() {
+            const recordings = JSON.parse(localStorage.getItem('speakingRecordings') || '[]');
+            const container = document.getElementById('recordings-container');
+            
+            if (recordings.length === 0) {
+                container.innerHTML = '<p class="text-gray-400">No recordings yet</p>';
+                return;
+            }
+            
+            container.innerHTML = recordings.map(rec => {
+                const date = new Date(rec.date).toLocaleString();
+                const minutes = Math.floor(rec.duration / 60);
+                const seconds = rec.duration % 60;
+                
+                return `
+                    <div class="glass-dark p-4 flex items-center justify-between">
+                        <div class="flex-1">
+                            <audio controls class="w-full">
+                                <source src="${rec.audioData}" type="audio/wav">
+                            </audio>
+                            <p class="text-sm text-gray-400 mt-2">
+                                ${date} - Duration: ${minutes}:${seconds.toString().padStart(2, '0')}
+                            </p>
+                        </div>
+                        <button class="btn-secondary ml-4" onclick="deleteRecording(${rec.id})">
+                            <i class="fas fa-trash"></i>
+                        </button>
+                    </div>
+                `;
+            }).join('');
+        }
+        
+        /**
+         * Delete a recording
+         */
+        function deleteRecording(id) {
+            showDeleteConfirm(() => {
+                let recordings = JSON.parse(localStorage.getItem('speakingRecordings') || '[]');
+                const beforeCount = recordings.length;
+                recordings = recordings.filter(rec => String(rec.id) !== String(id));
+                localStorage.setItem('speakingRecordings', JSON.stringify(recordings));
+                displayRecordings();
+                updateDashboardStats();
+                return recordings.length !== beforeCount;
+            });
+        }
+        
+        // ============================================
+        // DASHBOARD FUNCTIONS
+        // ============================================
+        
+        /**
+         * Update dashboard statistics
+         */
+        function updateDashboardStats() {
+            const readingMaterials = JSON.parse(localStorage.getItem('readingMaterials') || '[]');
+            const listeningMaterials = JSON.parse(localStorage.getItem('listeningMaterials') || '[]');
+            const writingDrafts = JSON.parse(localStorage.getItem('writingDrafts') || '[]');
+            const speakingRecordings = JSON.parse(localStorage.getItem('speakingRecordings') || '[]');
+            
+            document.getElementById('reading-count').textContent = readingMaterials.length;
+            document.getElementById('listening-count').textContent = listeningMaterials.length;
+            document.getElementById('writing-drafts').textContent = writingDrafts.length;
+            document.getElementById('speaking-recordings').textContent = speakingRecordings.length;
+        }
+        
+        // ============================================
+        // RESOURCE PAGES FUNCTIONS
+        // ============================================
+        
+        /**
+         * Load PDF Materials from all modules
+         */
+        function loadPDFMaterials() {
+            const allPDFs = [];
+            
+            // Get PDFs from Reading materials
+            const readingMaterials = JSON.parse(localStorage.getItem('readingMaterials') || '[]');
+            readingMaterials.forEach(item => {
+                if (item.pdfData && item.pdfName) {
+                    allPDFs.push({
+                        id: item.id,
+                        name: item.pdfName,
+                        data: item.pdfData,
+                        type: 'Reading',
+                        title: item.title,
+                        icon: 'fa-book',
+                        color: 'text-purple-400'
+                    });
+                }
+            });
+            
+            // Get PDFs from Listening materials
+            const listeningMaterials = JSON.parse(localStorage.getItem('listeningMaterials') || '[]');
+            listeningMaterials.forEach(item => {
+                if (item.pdfData && item.pdfName) {
+                    allPDFs.push({
+                        id: item.id,
+                        name: item.pdfName,
+                        data: item.pdfData,
+                        type: 'Listening',
+                        title: item.title,
+                        icon: 'fa-headphones',
+                        color: 'text-blue-400'
+                    });
+                }
+            });
+            
+            const container = document.getElementById('pdf-materials-list');
+            const noMaterials = document.getElementById('no-pdf-materials');
+            
+            if (allPDFs.length === 0) {
+                container.innerHTML = '';
+                noMaterials.style.display = 'block';
+                return;
+            }
+            
+            noMaterials.style.display = 'none';
+            container.innerHTML = allPDFs.map(pdf => `
+                <div class="glass p-8">
+                    <div class="flex items-start justify-between">
+                        <div class="flex items-start space-x-4 flex-1">
+                            <i class="fas ${pdf.icon} ${pdf.color} text-3xl mt-1"></i>
+                            <div class="flex-1">
+                                <h3 class="text-2xl font-bold mb-2">${pdf.title}</h3>
+                                <p class="text-gray-400 mb-1">
+                                    <i class="fas fa-file-pdf text-red-400 mr-2"></i>${pdf.name}
+                                </p>
+                                <p class="text-sm text-gray-500">${pdf.type} Module</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-3">
+                            <button class="btn-premium" onclick="openPDF('${pdf.data}', '${pdf.name}')">
+                                <i class="fas fa-eye mr-2"></i>Open
+                            </button>
+                            <button class="btn-secondary" onclick="downloadPDFDirect('${pdf.data}', '${pdf.name}')">
+                                <i class="fas fa-download mr-2"></i>Download
+                            </button>
+                            ${isLoggedIn() ? `
+                                <button class="btn-secondary" onclick="${pdf.type === 'Reading' ? `deleteReadingMaterial(${pdf.id})` : `deleteListeningMaterial(${pdf.id})`}">
+                                    <i class="fas fa-trash mr-2"></i>Delete
+                                </button>
+                            ` : ''}
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+        
+        /**
+         * Open PDF in new tab
+         */
+        function openPDF(data, name) {
+            const blob = dataURLtoBlob(data);
+            const url = URL.createObjectURL(blob);
+            window.open(url, '_blank');
+        }
+        
+        /**
+         * Download PDF directly
+         */
+        function downloadPDFDirect(data, name) {
+            const link = document.createElement('a');
+            link.href = data;
+            link.download = name;
+            link.click();
+        }
+        
+        /**
+         * Convert data URL to Blob
+         */
+        function dataURLtoBlob(dataurl) {
+            const arr = dataurl.split(',');
+            const mime = arr[0].match(/:(.*?);/)[1];
+            const bstr = atob(arr[1]);
+            let n = bstr.length;
+            const u8arr = new Uint8Array(n);
+            while(n--){
+                u8arr[n] = bstr.charCodeAt(n);
+            }
+            return new Blob([u8arr], {type:mime});
+        }
+        
+        /**
+         * Load Audio Practice materials
+         */
+        function loadAudioPractice() {
+            const listeningMaterials = JSON.parse(localStorage.getItem('listeningMaterials') || '[]');
+            const container = document.getElementById('audio-practice-list');
+            const noMaterials = document.getElementById('no-audio-practice');
+            
+            if (listeningMaterials.length === 0) {
+                container.innerHTML = '';
+                noMaterials.style.display = 'block';
+                return;
+            }
+            
+            noMaterials.style.display = 'none';
+            container.innerHTML = listeningMaterials.map(item => {
+                const audioSrc = item.audioData || item.audioUrl;
+                return `
+                    <div class="glass p-8">
+                        <div class="flex items-start justify-between mb-4">
+                            <h3 class="text-2xl font-bold text-blue-400">${item.title}</h3>
+                            ${isLoggedIn() ? `
+                                <button class="btn-secondary btn-compact" onclick="event.stopPropagation(); deleteListeningMaterial(${item.id});">
+                                    <i class="fas fa-trash mr-1"></i>Delete
+                                </button>
+                            ` : ''}
+                        </div>
+                        
+                        ${audioSrc ? `
+                            <div class="bg-white/5 p-6 rounded-lg mb-4">
+                                <div class="flex items-center justify-between mb-3">
+                                    <h4 class="font-semibold">
+                                        <i class="fas fa-play-circle mr-2"></i>Audio Player
+                                    </h4>
+                                    ${item.audioData ? `
+                                        <button class="btn-secondary text-sm" onclick="downloadAudio('${item.audioData}', '${item.title}.mp3')">
+                                            <i class="fas fa-download mr-2"></i>Download
+                                        </button>
+                                    ` : ''}
+                                </div>
+                                <audio controls class="w-full">
+                                    <source src="${audioSrc}" type="audio/mpeg">
+                                    Your browser does not support the audio element.
+                                </audio>
+                            </div>
+                        ` : ''}
+                        
+                        ${item.transcript ? `
+                            <div class="mb-4">
+                                <button class="btn-premium mb-3" onclick="toggleTranscript(${item.id})">
+                                    <i class="fas fa-file-alt mr-2"></i>Show Transcript
+                                </button>
+                                <div id="transcript-${item.id}" class="hidden bg-white/5 p-6 rounded-lg">
+                                    <h4 class="font-semibold mb-3">Transcript:</h4>
+                                    <p class="text-gray-300 leading-relaxed">${item.transcript.replace(/\n/g, '<br>')}</p>
+                                </div>
+                            </div>
+                        ` : ''}
+                        
+                        ${item.questions && item.questions.length > 0 ? `
+                            <div>
+                                <h4 class="font-semibold mb-3">Questions:</h4>
+                                <ol class="list-decimal list-inside space-y-2 text-gray-300">
+                                    ${item.questions.map(q => `<li>${q}</li>`).join('')}
+                                </ol>
+                            </div>
+                        ` : ''}
+                    </div>
+                `;
+            }).join('');
+        }
+        
+        /**
+         * Download audio file
+         */
+        function downloadAudio(data, filename) {
+            const link = document.createElement('a');
+            link.href = data;
+            link.download = filename;
+            link.click();
+        }
+        
+        /**
+         * Toggle transcript visibility
+         */
+        function toggleTranscript(id) {
+            const transcript = document.getElementById(`transcript-${id}`);
+            transcript.classList.toggle('hidden');
+        }
+        
+        /**
+         * Load Reading Passages
+         */
+        function loadReadingPassages() {
+            const readingMaterials = JSON.parse(localStorage.getItem('readingMaterials') || '[]');
+            const container = document.getElementById('reading-passages-list');
+            const noMaterials = document.getElementById('no-reading-passages');
+            
+            if (readingMaterials.length === 0) {
+                container.innerHTML = '';
+                noMaterials.style.display = 'block';
+                return;
+            }
+            
+            noMaterials.style.display = 'none';
+            container.innerHTML = readingMaterials.map(item => `
+                <div class="glass p-8 cursor-pointer hover:bg-white/5 transition" onclick="openReadingPassage(${item.id})">
+                    <div class="flex items-start justify-between">
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold text-purple-400 mb-3">${item.title}</h3>
+                            <p class="text-gray-300 mb-4">${item.passage.substring(0, 200)}...</p>
+                            <div class="flex gap-4 text-sm text-gray-400">
+                                ${item.questions.length > 0 ? `<span><i class="fas fa-question-circle mr-1"></i>${item.questions.length} questions</span>` : ''}
+                                ${item.pdfName ? `<span><i class="fas fa-file-pdf text-red-400 mr-1"></i>PDF available</span>` : ''}
+                                ${item.imageName ? `<span><i class="fas fa-image text-green-400 mr-1"></i>Image included</span>` : ''}
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-2" onclick="event.stopPropagation();">
+                            ${isLoggedIn() ? `
+                                <button class="btn-secondary btn-compact" onclick="deleteReadingMaterial(${item.id})">
+                                    <i class="fas fa-trash mr-1"></i>Delete
+                                </button>
+                            ` : ''}
+                            <i class="fas fa-arrow-right text-2xl text-gray-500"></i>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+        
+        /**
+         * Open reading passage detail
+         */
+        function openReadingPassage(id) {
+            showPage('reading');
+            setTimeout(() => {
+                const element = document.querySelector(`[data-id="${id}"]`);
+                if (element) {
+                    element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }, 100);
+        }
+        
+        /**
+         * Load Mock Tests
+         */
+        function loadMockTests() {
+            const mockTests = JSON.parse(localStorage.getItem('mockTests') || '[]');
+            const container = document.getElementById('mock-tests-list');
+            const noMaterials = document.getElementById('no-mock-tests');
+            
+            if (mockTests.length === 0) {
+                container.innerHTML = '';
+                noMaterials.style.display = 'block';
+                return;
+            }
+            
+            noMaterials.style.display = 'none';
+            container.innerHTML = mockTests.map(test => `
+                <div class="glass p-8">
+                    <div class="flex items-start justify-between">
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold text-blue-400 mb-3">${test.title}</h3>
+                            <p class="text-gray-300 mb-4">${test.description || 'Complete IELTS Practice Test'}</p>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-4">
+                                <div class="bg-white/5 p-3 rounded-lg text-center">
+                                    <i class="fas fa-headphones text-blue-400 mb-1"></i>
+                                    <p class="text-sm">Listening</p>
+                                </div>
+                                <div class="bg-white/5 p-3 rounded-lg text-center">
+                                    <i class="fas fa-book text-purple-400 mb-1"></i>
+                                    <p class="text-sm">Reading</p>
+                                </div>
+                                <div class="bg-white/5 p-3 rounded-lg text-center">
+                                    <i class="fas fa-pen text-pink-400 mb-1"></i>
+                                    <p class="text-sm">Writing</p>
+                                </div>
+                                <div class="bg-white/5 p-3 rounded-lg text-center">
+                                    <i class="fas fa-microphone text-green-400 mb-1"></i>
+                                    <p class="text-sm">Speaking</p>
+                                </div>
+                            </div>
+                        </div>
+                        ${isLoggedIn() ? `
+                            <button class="btn-secondary btn-compact ml-4" onclick="event.stopPropagation(); deleteMockTest(${test.id});">
+                                <i class="fas fa-trash mr-1"></i>Delete
+                            </button>
+                        ` : ''}
+                    </div>
+                    <button class="btn-premium w-full mt-4" onclick="startMockTest(${test.id})">
+                        <i class="fas fa-play mr-2"></i>Start Mock Test
+                    </button>
+                </div>
+            `).join('');
+        }
+        
+        /**
+         * Start mock test
+         */
+        function startMockTest(id) {
+            alert('Mock test will begin. This feature allows you to practice all four IELTS skills in exam conditions.');
+            // Future enhancement: implement full mock test functionality
+        }
+        
+        /**
+         * Load Vocabulary
+         */
+        function loadVocabulary() {
+            const vocabulary = JSON.parse(localStorage.getItem('vocabulary') || '[]');
+            const container = document.getElementById('vocabulary-list');
+            const noMaterials = document.getElementById('no-vocabulary');
+            
+            if (vocabulary.length === 0) {
+                container.innerHTML = '';
+                noMaterials.style.display = 'block';
+                return;
+            }
+            
+            noMaterials.style.display = 'none';
+            container.innerHTML = vocabulary.map(item => `
+                <div class="glass p-6">
+                    <div class="flex items-start justify-between mb-3">
+                        <h3 class="text-xl font-bold text-purple-400">${item.word}</h3>
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs bg-purple-500/20 text-purple-300 px-3 py-1 rounded-full">${item.type || 'Word'}</span>
+                            ${isLoggedIn() ? `
+                                <button class="btn-secondary btn-compact" onclick="event.stopPropagation(); deleteVocabularyItem(${item.id});">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                            ` : ''}
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <div>
+                            <p class="text-sm text-gray-400 mb-1">Meaning:</p>
+                            <p class="text-gray-200">${item.meaning}</p>
+                        </div>
+                        ${item.example ? `
+                            <div>
+                                <p class="text-sm text-gray-400 mb-1">Example:</p>
+                                <p class="text-gray-300 italic">"${item.example}"</p>
+                            </div>
+                        ` : ''}
+                        ${item.synonyms ? `
+                            <div>
+                                <p class="text-sm text-gray-400 mb-1">Synonyms:</p>
+                                <p class="text-gray-300">${item.synonyms}</p>
+                            </div>
+                        ` : ''}
+                    </div>
+                </div>
+            `).join('');
+        }
+        
+        // ============================================
+        // AUTHENTICATION SYSTEM
+        // ============================================
+        
+        /**
+         * ADMIN CREDENTIALS
+         * ==================
+         * Change these values to set your own username and password
+         * 
+         * Default credentials:
+         * Username: admin
+         * Password: admin123
+         * 
+         * TO CHANGE YOUR CREDENTIALS:
+         * 1. Find this section in the code
+         * 2. Change the values below
+         * 3. Save the file
+         * 
+         * Example:
+         * const ADMIN_USERNAME = 'shairislam';
+         * const ADMIN_PASSWORD = 'mySecurePassword2024';
+         */
+        const ADMIN_USERNAME = 'admin';
+        const ADMIN_PASSWORD = 'admin123';
+        
+        /**
+         * Get current admin username (checks localStorage first, then default)
+         */
+        function getAdminUsername() {
+            return localStorage.getItem('adminUsername') || ADMIN_USERNAME;
+        }
+        
+        /**
+         * Get current admin password (checks localStorage first, then default)
+         */
+        function getAdminPassword() {
+            return localStorage.getItem('adminPassword') || ADMIN_PASSWORD;
+        }
+        
+        /**
+         * Check if user is logged in
+         */
+        function isLoggedIn() {
+            return localStorage.getItem('adminLoggedIn') === 'true';
+        }
+        
+        /**
+         * Show login modal
+         */
+        function showLoginModal() {
+            document.getElementById('login-modal').classList.remove('hidden');
+            document.getElementById('admin-username').value = '';
+            document.getElementById('admin-password').value = '';
+            document.getElementById('login-error').classList.add('hidden');
+        }
+        
+        /**
+         * Close login modal
+         */
+        function closeLoginModal() {
+            document.getElementById('login-modal').classList.add('hidden');
+            // If trying to access admin, redirect to home
+            const currentPage = document.querySelector('.page-section.active');
+            if (currentPage && currentPage.id === 'admin-page') {
+                showPage('home');
+            }
+        }
+        
+        /**
+         * Attempt login
+         */
+        function attemptLogin() {
+            const username = document.getElementById('admin-username').value;
+            const password = document.getElementById('admin-password').value;
+            
+            const validUsername = getAdminUsername();
+            const validPassword = getAdminPassword();
+            
+            if (username === validUsername && password === validPassword) {
+                // Login successful
+                localStorage.setItem('adminLoggedIn', 'true');
+                localStorage.setItem('currentAdminUsername', username);
+                closeLoginModal();
+                updateAdminUI();
+                showPage('admin');
+                
+                // Update the current username display in settings
+                if (document.getElementById('current-username-display')) {
+                    document.getElementById('current-username-display').value = username;
+                }
+                
+                alert('✅ Login successful! Welcome to Admin Panel, ' + username + '!');
+            } else {
+                // Login failed
+                const errorDiv = document.getElementById('login-error');
+                const errorMsg = document.getElementById('login-error-message');
+                errorMsg.textContent = 'Invalid username or password. Please try again.';
+                errorDiv.classList.remove('hidden');
+                
+                // Clear password field
+                document.getElementById('admin-password').value = '';
+            }
+        }
+        
+        /**
+         * Logout function
+         */
+        function logout() {
+            if (confirm('Are you sure you want to logout?')) {
+                localStorage.setItem('adminLoggedIn', 'false');
+                localStorage.removeItem('currentAdminUsername');
+                updateAdminUI();
+                showPage('home');
+                alert('✅ You have been logged out successfully.');
+            }
+        }
+        
+        /**
+         * Update UI based on login status
+         */
+        function updateAdminUI() {
+            const logoutBtn = document.getElementById('logout-btn');
+            
+            if (isLoggedIn()) {
+                // Show logout button when logged in
+                logoutBtn.classList.remove('hidden');
+            } else {
+                // Hide logout button when not logged in
+                logoutBtn.classList.add('hidden');
+            }
+        }
+        
+        /**
+         * Check admin access before showing admin page
+         */
+        function checkAdminAccess() {
+            if (!isLoggedIn()) {
+                showLoginModal();
+                return false;
+            }
+            
+            // Update current username display when accessing admin
+            const currentUsername = localStorage.getItem('currentAdminUsername') || getAdminUsername();
+            const usernameDisplay = document.getElementById('current-username-display');
+            if (usernameDisplay) {
+                usernameDisplay.value = currentUsername;
+            }
+            
+            return true;
+        }
+        
+        /**
+         * Change Admin Username
+         */
+        function changeAdminUsername() {
+            const newUsername = document.getElementById('new-username').value;
+            const confirmPassword = document.getElementById('username-change-password').value;
+            const currentPassword = getAdminPassword();
+            
+            // Validation
+            if (!newUsername || !confirmPassword) {
+                alert('⚠️ Please fill in all fields');
+                return;
+            }
+            
+            if (newUsername.length < 3) {
+                alert('⚠️ Username must be at least 3 characters long');
+                return;
+            }
+            
+            // Verify password
+            if (confirmPassword !== currentPassword) {
+                alert('❌ Incorrect password. Please try again.');
+                document.getElementById('username-change-password').value = '';
+                return;
+            }
+            
+            // Confirm change
+            if (!confirm('Change username to "' + newUsername + '"?\n\nYou will need to use this username for future logins.')) {
+                return;
+            }
+            
+            // Update username
+            localStorage.setItem('adminUsername', newUsername);
+            localStorage.setItem('currentAdminUsername', newUsername);
+            
+            // Update display
+            document.getElementById('current-username-display').value = newUsername;
+            
+            // Clear fields
+            document.getElementById('new-username').value = '';
+            document.getElementById('username-change-password').value = '';
+            
+            alert('✅ Username changed successfully!\n\nNew username: ' + newUsername + '\n\nPlease remember this for future logins.');
+        }
+        
+        /**
+         * Change Admin Password
+         */
+        function changeAdminPassword() {
+            const currentPassword = document.getElementById('current-password').value;
+            const newPassword = document.getElementById('new-password').value;
+            const confirmPassword = document.getElementById('confirm-new-password').value;
+            const validCurrentPassword = getAdminPassword();
+            
+            // Validation
+            if (!currentPassword || !newPassword || !confirmPassword) {
+                alert('⚠️ Please fill in all fields');
+                return;
+            }
+            
+            // Verify current password
+            if (currentPassword !== validCurrentPassword) {
+                alert('❌ Current password is incorrect');
+                document.getElementById('current-password').value = '';
+                return;
+            }
+            
+            // Check new password length
+            if (newPassword.length < 6) {
+                alert('⚠️ New password must be at least 6 characters long');
+                return;
+            }
+            
+            // Check if passwords match
+            if (newPassword !== confirmPassword) {
+                alert('❌ New passwords do not match');
+                document.getElementById('confirm-new-password').value = '';
+                return;
+            }
+            
+            // Confirm change
+            if (!confirm('Change your admin password?\n\nYou will need to use the new password for future logins.')) {
+                return;
+            }
+            
+            // Update password
+            localStorage.setItem('adminPassword', newPassword);
+            
+            // Clear fields
+            document.getElementById('current-password').value = '';
+            document.getElementById('new-password').value = '';
+            document.getElementById('confirm-new-password').value = '';
+            
+            alert('✅ Password changed successfully!\n\nPlease remember your new password for future logins.');
+        }
+        
+        // Add Enter key support for login
+        document.addEventListener('DOMContentLoaded', function() {
+            const passwordInput = document.getElementById('admin-password');
+            const usernameInput = document.getElementById('admin-username');
+            
+            if (passwordInput) {
+                passwordInput.addEventListener('keypress', function(e) {
+                    if (e.key === 'Enter') {
+                        attemptLogin();
+                    }
+                });
+            }
+            
+            if (usernameInput) {
+                usernameInput.addEventListener('keypress', function(e) {
+                    if (e.key === 'Enter') {
+                        attemptLogin();
+                    }
+                });
+            }
+        });
+        
+        // ============================================
+        // GLOBAL SEARCH SYSTEM
+        // ============================================
+        
+        let searchTimeout;
+        
+        /**
+         * Perform global search across all modules
+         */
+        function performGlobalSearch(query) {
+            clearTimeout(searchTimeout);
+            
+            const resultsContainer = document.getElementById('search-results');
+            
+            if (!query || query.trim().length < 2) {
+                resultsContainer.classList.add('hidden');
+                return;
+            }
+            
+            searchTimeout = setTimeout(() => {
+                const results = [];
+                const searchTerm = query.toLowerCase().trim();
+                
+                // Search Reading Materials
+                const readingMaterials = JSON.parse(localStorage.getItem('readingMaterials') || '[]');
+                readingMaterials.forEach(item => {
+                    if (item.title.toLowerCase().includes(searchTerm) || 
+                        item.passage.toLowerCase().includes(searchTerm) ||
+                        item.pdfName?.toLowerCase().includes(searchTerm) ||
+                        item.imageName?.toLowerCase().includes(searchTerm)) {
+                        results.push({
+                            id: item.id,
+                            type: 'Reading',
+                            title: item.title,
+                            icon: 'fa-book',
+                            color: 'text-purple-400',
+                            page: 'reading',
+                            description: item.passage.substring(0, 100) + '...'
+                        });
+                    }
+                });
+                
+                // Search Listening Materials
+                const listeningMaterials = JSON.parse(localStorage.getItem('listeningMaterials') || '[]');
+                listeningMaterials.forEach(item => {
+                    if (item.title.toLowerCase().includes(searchTerm) ||
+                        item.transcript?.toLowerCase().includes(searchTerm) ||
+                        item.audioName?.toLowerCase().includes(searchTerm) ||
+                        item.pdfName?.toLowerCase().includes(searchTerm)) {
+                        results.push({
+                            id: item.id,
+                            type: 'Listening',
+                            title: item.title,
+                            icon: 'fa-headphones',
+                            color: 'text-blue-400',
+                            page: 'listening',
+                            description: item.audioName || 'Audio material'
+                        });
+                    }
+                });
+                
+                // Search Writing Tasks
+                const writingTasks = JSON.parse(localStorage.getItem('writingTasks') || '[]');
+                writingTasks.forEach(item => {
+                    if (item.question.toLowerCase().includes(searchTerm) ||
+                        item.sample?.toLowerCase().includes(searchTerm)) {
+                        const taskType = item.type === 'task1' ? 'Task 1' : 'Task 2';
+                        results.push({
+                            id: item.id,
+                            type: 'Writing ' + taskType,
+                            title: item.question.substring(0, 80) + '...',
+                            icon: 'fa-pen',
+                            color: 'text-pink-400',
+                            page: 'writing',
+                            description: 'IELTS Writing ' + taskType
+                        });
+                    }
+                });
+                
+                // Search Speaking Questions
+                const speakingQuestions = JSON.parse(localStorage.getItem('speakingQuestions') || '{}');
+                Object.keys(speakingQuestions).forEach(part => {
+                    speakingQuestions[part].forEach(set => {
+                        const questionsText = set.questions.join(' ').toLowerCase();
+                        if (questionsText.includes(searchTerm)) {
+                            const partName = part.replace('part', 'Part ');
+                            results.push({
+                                id: set.id,
+                                type: 'Speaking ' + partName,
+                                title: set.questions[0].substring(0, 80),
+                                icon: 'fa-microphone',
+                                color: 'text-green-400',
+                                page: 'speaking',
+                                part: part,
+                                description: 'Speaking ' + partName + ' questions'
+                            });
+                        }
+                    });
+                });
+                
+                // Display Results
+                displaySearchResults(results, searchTerm);
+            }, 300);
+        }
+        
+        /**
+         * Display search results
+         */
+        function displaySearchResults(results, searchTerm) {
+            const resultsContainer = document.getElementById('search-results');
+            
+            if (results.length === 0) {
+                resultsContainer.innerHTML = `
+                    <div class="p-6 text-center text-gray-400">
+                        <i class="fas fa-search text-4xl mb-2"></i>
+                        <p class="font-semibold">No results found</p>
+                        <p class="text-sm">Try different keywords</p>
+                    </div>
+                `;
+                resultsContainer.classList.remove('hidden');
+                return;
+            }
+            
+            resultsContainer.innerHTML = `
+                <div class="p-3 bg-white/5 border-b border-white/10">
+                    <p class="text-sm text-gray-400">Found ${results.length} result${results.length !== 1 ? 's' : ''} for "${searchTerm}"</p>
+                </div>
+                ${results.map(result => `
+                    <div class="search-result-item" onclick="navigateToSearchResult('${result.page}', ${result.id}, '${result.part || ''}')">
+                        <div class="flex items-start">
+                            <i class="fas ${result.icon} ${result.color} text-xl mr-3 mt-1"></i>
+                            <div class="flex-1 min-w-0">
+                                <div class="font-semibold text-white truncate">${highlightSearchTerm(result.title, searchTerm)}</div>
+                                <div class="text-xs text-gray-400 mt-1">${result.type}</div>
+                                ${result.description ? `<div class="text-sm text-gray-300 mt-1 truncate">${highlightSearchTerm(result.description, searchTerm)}</div>` : ''}
+                            </div>
+                            <i class="fas fa-arrow-right text-gray-500 ml-2"></i>
+                        </div>
+                    </div>
+                `).join('')}
+            `;
+            
+            resultsContainer.classList.remove('hidden');
+        }
+        
+        /**
+         * Highlight search term in results
+         */
+        function highlightSearchTerm(text, searchTerm) {
+            if (!searchTerm) return text;
+            const regex = new RegExp(`(${searchTerm})`, 'gi');
+            return text.replace(regex, '<mark class="bg-yellow-400/30 text-yellow-200 px-1 rounded">$1</mark>');
+        }
+        
+        /**
+         * Navigate to search result
+         */
+        function navigateToSearchResult(page, id, part) {
+            // Close search
+            document.getElementById('search-results').classList.add('hidden');
+            document.getElementById('global-search').value = '';
+            
+            // Navigate to page
+            showPage(page);
+            
+            // Scroll to specific item
+            setTimeout(() => {
+                if (page === 'speaking' && part) {
+                    showSpeakingPart(part);
+                } else if (page === 'writing') {
+                    showWritingTasks('task1');
+                    showWritingTasks('task2');
+                }
+                
+                // Try to scroll to the specific item
+                const element = document.querySelector(`[data-id="${id}"]`);
+                if (element) {
+                    element.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    element.classList.add('highlight-flash');
+                    setTimeout(() => element.classList.remove('highlight-flash'), 2000);
+                }
+            }, 100);
+        }
+        
+        // Close search results when clicking outside
+        document.addEventListener('click', function(e) {
+            const searchContainer = document.querySelector('.search-container');
+            const searchResults = document.getElementById('search-results');
+            
+            if (searchContainer && !searchContainer.contains(e.target)) {
+                searchResults?.classList.add('hidden');
+            }
+        });
+        
+        // Clear search on Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                document.getElementById('search-results')?.classList.add('hidden');
+                document.getElementById('global-search').value = '';
+            }
+        });
+        
+        // ============================================
+        // INITIALIZATION
+        // ============================================
+        
+        // Load dashboard stats on page load
+        window.addEventListener('load', function() {
+            updateDashboardStats();
+            displayRecordings();
+            updateAdminUI(); // Update admin UI based on login status
+        });
+        
+        // Initialize word counter
+        if (document.getElementById('writing-response')) {
+            updateWordCount();
+        }
+        
+        console.log('IELTS Core Platform Loaded Successfully!');
+        console.log('Created by Shair Islam');
+    </script>
+    
+</body>
+</html>

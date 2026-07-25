@@ -1,0 +1,261 @@
+==============================================================
+    IELTS CORE - QUICK START GUIDE
+    Created by Shair Islam
+==============================================================
+
+📌 GETTING STARTED (3 Simple Steps)
+==============================================================
+
+STEP 1: Open the Website
+   • Double-click on "index.html"
+   • It opens in your browser
+   • Done! Website is ready
+
+STEP 2: Add Your First Content
+   • Click "Admin" in the menu
+   • Add a reading passage or audio
+   • Click "Save"
+
+STEP 3: Start Using
+   • Go to Reading/Listening/Writing/Speaking
+   • Practice and learn!
+
+
+📚 HOW TO ADD CONTENT
+==============================================================
+
+READING MATERIALS:
+-----------------
+1. Go to Admin page
+2. Find "Add Reading Materials" section
+3. Enter title (e.g., "Climate Change")
+4. Paste your reading passage
+5. Add questions (one per line)
+6. Add answers (one per line)
+7. (Optional) Upload a PDF file
+8. Click "Save Reading Material"
+
+
+LISTENING MATERIALS:
+-------------------
+1. Go to Admin page
+2. Find "Add Listening Materials" section
+3. Enter title (e.g., "Part 1 Practice")
+4. Choose ONE option:
+   • Upload MP3 file from computer
+   OR
+   • Paste audio URL (from Google Drive, etc.)
+5. Add questions
+6. Add answers
+7. Click "Save Listening Material"
+
+
+WRITING TASKS:
+-------------
+1. Go to Admin page
+2. Find "Add Writing Tasks" section
+3. Select Task 1 or Task 2
+4. Enter the question/prompt
+5. (Optional) Add sample answer
+6. Click "Save Writing Task"
+
+
+SPEAKING QUESTIONS:
+------------------
+1. Go to Admin page
+2. Find "Add Speaking Questions" section
+3. Select Part (1, 2, or 3)
+4. Enter questions (one per line)
+5. Click "Save Speaking Questions"
+
+
+🎯 QUICK TIPS FOR AUDIO FILES
+==============================================================
+
+METHOD 1: Upload from Computer
+   • File must be MP3 or WAV
+   • Click "Choose File"
+   • Select your audio file
+   • Done!
+
+METHOD 2: Use URL (Recommended for large files)
+   • Upload MP3 to Google Drive
+   • Right-click → Get link → Copy link
+   • Make it "Anyone with link can view"
+   • Paste URL in "Audio URL" field
+   • Done!
+
+
+🎤 VOICE RECORDING GUIDE
+==============================================================
+
+1. Go to Speaking page
+2. Click "Start Recording"
+3. Browser asks for microphone → Click "Allow"
+4. Speak your answer
+5. Click "Stop Recording"
+6. Recording is saved automatically
+7. Listen to playback
+
+
+⚠️ IMPORTANT NOTES
+==============================================================
+
+✓ Data Storage:
+  - All data saved in browser (LocalStorage)
+  - Don't clear browser cache or data will be lost
+  - Use same browser to access your content
+
+✓ File Sizes:
+  - PDFs: Keep under 10MB
+  - Audio: Keep under 20MB
+  - Large files may slow down the site
+
+✓ Best Browser:
+  - Use Google Chrome for best results
+  - Firefox and Edge also work well
+  - Safari works but some features limited
+
+✓ Backup:
+  - Copy important text to external files
+  - Browser data is not permanent
+  - Consider hosting online for permanent storage
+
+
+🎨 CUSTOMIZATION
+==============================================================
+
+Change Website Name:
+   • Open index.html in text editor
+   • Find: <h1 class="text-2xl font-bold">IELTS Core</h1>
+   • Replace "IELTS Core" with your name
+
+Change Footer:
+   • Find: Created by <span...>Shair Islam</span>
+   • Replace with your name
+
+Change Facebook Link:
+   • Find: href="https://www.facebook.com/..."
+   • Replace with your Facebook profile URL
+
+
+🔧 TROUBLESHOOTING
+==============================================================
+
+Problem: Can't hear audio
+Fix: Check file is MP3/WAV, volume is up
+
+Problem: Recording doesn't work
+Fix: Allow microphone in browser settings, use Chrome
+
+Problem: PDF won't download
+Fix: Allow popups/downloads in browser settings
+
+Problem: Lost all data
+Fix: Don't clear browser cache. Data is browser-specific.
+
+
+📱 MOBILE USE
+==============================================================
+
+✓ Website works on phones and tablets
+✓ Best to add content from computer
+✓ Students can access from any device
+✓ Responsive design adjusts to screen size
+
+
+🌐 PUBLISH ONLINE (FREE)
+==============================================================
+
+Option 1 - GitHub Pages:
+   1. Create GitHub account
+   2. Upload index.html
+   3. Enable Pages in settings
+   4. Share your link!
+
+Option 2 - Netlify:
+   1. Go to netlify.com
+   2. Drag and drop index.html
+   3. Get instant website!
+
+Option 3 - Vercel:
+   1. Go to vercel.com
+   2. Upload file
+   3. Deploy in seconds!
+
+
+📞 NEED HELP?
+==============================================================
+
+1. Read the full README.md file
+2. Check code comments in index.html
+3. Test in Google Chrome browser
+4. Make sure JavaScript is enabled
+5. Check browser console for errors (Press F12)
+
+
+✨ FEATURES SUMMARY
+==============================================================
+
+✓ 7 Complete Pages
+✓ Beautiful Glassmorphism Design
+✓ Fully Responsive
+✓ Audio Player
+✓ Voice Recording
+✓ PDF Upload/Download
+✓ Progress Tracking
+✓ LocalStorage Database
+✓ No Server Required
+✓ Works Offline
+✓ Mobile Friendly
+✓ Professional UI
+
+
+🎓 STUDY WORKFLOW
+==============================================================
+
+For Students:
+1. Open website
+2. Check Dashboard for progress
+3. Choose a skill (Reading/Listening/Writing/Speaking)
+4. Practice with materials
+5. Save drafts/recordings
+6. Track improvement
+
+For Teachers:
+1. Add all materials via Admin
+2. Share website link with students
+3. Students access from their devices
+4. Each student's progress saved locally
+5. Easy content management
+
+
+📋 CHECKLIST FOR FIRST USE
+==============================================================
+
+□ Open index.html in browser
+□ Click through all pages (Home, Dashboard, Reading, etc.)
+□ Go to Admin page
+□ Add 1 reading passage (test)
+□ Add 1 audio file (test)
+□ Check if reading passage appears on Reading page
+□ Check if audio plays on Listening page
+□ Try recording your voice on Speaking page
+□ Test writing area with word counter
+□ Check Dashboard shows your stats
+□ Everything working? Start adding real content!
+
+
+🎉 YOU'RE READY!
+==============================================================
+
+Your IELTS Core platform is now ready to use!
+
+Add your materials and start your IELTS preparation journey.
+
+Good luck! 🚀
+
+---
+Created by Shair Islam
+Facebook: https://www.facebook.com/share/1JgLnEPVzA/?mibextid=wwXIfr
+==============================================================
